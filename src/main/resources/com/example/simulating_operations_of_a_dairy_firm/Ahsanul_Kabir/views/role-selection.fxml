@@ -1,0 +1,37 @@
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="750.0" prefWidth="1100.0"
+            style="-fx-background-color: #f0f7f4;"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.RoleSelectionController">
+
+    <VBox alignment="CENTER"
+          spacing="25"
+          AnchorPane.topAnchor="50"
+          AnchorPane.bottomAnchor="50"
+          AnchorPane.leftAnchor="50"
+          AnchorPane.rightAnchor="50">
+
+        <Label text="DAIRY FIRM OPERATIONS MANAGEMENT SYSTEM"
+               style="-fx-font-size: 27px; -fx-font-weight: bold; -fx-text-fill: #185c40;"/>
+
+        <Label text="Select Your Role"
+               style="-fx-font-size: 20px; -fx-text-fill: #263b35;"/>
+
+        <Button text="Processing Plant Manager"
+                onAction="#openManagerDashboard"
+                prefWidth="320"
+                prefHeight="55"
+                style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold; -fx-background-radius: 8;"/>
+
+        <Button text="QA Inspector"
+                onAction="#openQADashboard"
+                prefWidth="320"
+                prefHeight="55"
+                style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold; -fx-background-radius: 8;"/>
+
+    </VBox>
+
+</AnchorPane>

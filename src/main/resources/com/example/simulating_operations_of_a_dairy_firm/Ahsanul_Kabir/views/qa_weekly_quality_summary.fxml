@@ -1,0 +1,152 @@
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.QAWeeklyQualitySummaryController"
+            prefWidth="1100.0"
+            prefHeight="750.0"
+            style="-fx-background-color: #f3f7f4;">
+
+    <Label text="Weekly Quality Summary"
+           layoutX="35.0"
+           layoutY="15.0"
+           style="-fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: #24543b;"/>
+
+    <Label text="Week / Period"
+           layoutX="40.0"
+           layoutY="65.0"/>
+
+    <TextField fx:id="weekField"
+               promptText="Example: Week 1 - November 2026"
+               layoutX="220.0"
+               layoutY="60.0"
+               prefWidth="300.0"/>
+
+    <Label text="Total Batches Inspected"
+           layoutX="40.0"
+           layoutY="110.0"/>
+
+    <TextField fx:id="totalBatchesField"
+               promptText="Enter total"
+               layoutX="220.0"
+               layoutY="105.0"
+               prefWidth="180.0"/>
+
+    <Label text="Passed Batches"
+           layoutX="40.0"
+           layoutY="155.0"/>
+
+    <TextField fx:id="passedBatchesField"
+               promptText="Enter passed count"
+               layoutX="220.0"
+               layoutY="150.0"
+               prefWidth="180.0"/>
+
+    <Label text="Failed Batches"
+           layoutX="40.0"
+           layoutY="200.0"/>
+
+    <TextField fx:id="failedBatchesField"
+               promptText="Enter failed count"
+               layoutX="220.0"
+               layoutY="195.0"
+               prefWidth="180.0"/>
+
+    <Button text="Calculate Pass Rate"
+            onAction="#calculatePassRate"
+            layoutX="220.0"
+            layoutY="240.0"
+            prefWidth="180.0"
+            style="-fx-background-color: #3976a5; -fx-text-fill: white; -fx-font-weight: bold;"/>
+
+    <Label text="Pass Rate:"
+           layoutX="430.0"
+           layoutY="247.0"
+           style="-fx-font-weight: bold;"/>
+
+    <Label fx:id="passRateLabel"
+           text="Not calculated"
+           layoutX="510.0"
+           layoutY="247.0"
+           style="-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #24543b;"/>
+
+    <Label text="Remarks"
+           layoutX="40.0"
+           layoutY="290.0"/>
+
+    <TextArea fx:id="remarksArea"
+              promptText="Enter weekly quality observations"
+              layoutX="220.0"
+              layoutY="285.0"
+              prefWidth="350.0"
+              prefHeight="65.0"
+              wrapText="true"/>
+
+    <Button text="Save Weekly Summary"
+            onAction="#saveWeeklySummary"
+            layoutX="220.0"
+            layoutY="365.0"
+            prefWidth="190.0"
+            style="-fx-background-color: #2e7d50; -fx-text-fill: white; -fx-font-weight: bold;"/>
+
+    <Label fx:id="statusLabel"
+           layoutX="430.0"
+           layoutY="373.0"
+           prefWidth="550.0"
+           style="-fx-text-fill: #24543b;"/>
+
+    <Label text="Weekly Quality Summary History"
+           layoutX="40.0"
+           layoutY="415.0"
+           style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="summaryTable"
+               layoutX="40.0"
+               layoutY="450.0"
+               prefWidth="1020.0"
+               prefHeight="195.0">
+
+        <columns>
+            <TableColumn fx:id="weekColumn"
+                         text="Week"
+                         prefWidth="150.0"/>
+
+            <TableColumn fx:id="totalColumn"
+                         text="Total"
+                         prefWidth="90.0"/>
+
+            <TableColumn fx:id="passedColumn"
+                         text="Passed"
+                         prefWidth="90.0"/>
+
+            <TableColumn fx:id="failedColumn"
+                         text="Failed"
+                         prefWidth="90.0"/>
+
+            <TableColumn fx:id="passRateColumn"
+                         text="Pass Rate"
+                         prefWidth="110.0"/>
+
+            <TableColumn fx:id="remarksColumn"
+                         text="Remarks"
+                         prefWidth="250.0"/>
+
+            <TableColumn fx:id="dateColumn"
+                         text="Report Date"
+                         prefWidth="230.0"/>
+        </columns>
+    </TableView>
+
+    <Button text="Back to QA Dashboard"
+            onAction="#backToDashboard"
+            layoutX="40.0"
+            layoutY="680.0"
+            prefWidth="190.0"
+            style="-fx-background-color: #455a64; -fx-text-fill: white;"/>
+
+</AnchorPane>
