@@ -1,0 +1,88 @@
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.ManagerShiftAssignmentController"
+            prefWidth="1100.0"
+            prefHeight="750.0"
+            style="-fx-background-color: #f3f7f4;">
+
+    <Label text="Assign Shift Workers"
+           layoutX="35.0" layoutY="25.0"
+           style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #24543b;"/>
+
+    <Label text="Worker ID"
+           layoutX="40.0" layoutY="100.0"/>
+
+    <TextField fx:id="workerIdField"
+               promptText="Enter worker ID"
+               layoutX="160.0" layoutY="95.0"
+               prefWidth="250.0"/>
+
+    <Label text="Shift"
+           layoutX="40.0" layoutY="155.0"/>
+
+    <ComboBox fx:id="shiftComboBox"
+              promptText="Select shift"
+              layoutX="160.0" layoutY="150.0"
+              prefWidth="250.0"/>
+
+    <Label text="Machine Line"
+           layoutX="40.0" layoutY="210.0"/>
+
+    <ComboBox fx:id="machineLineComboBox"
+              promptText="Select machine line"
+              layoutX="160.0" layoutY="205.0"
+              prefWidth="250.0"/>
+
+    <Button text="Save Assignment"
+            onAction="#saveAssignment"
+            layoutX="160.0" layoutY="260.0"
+            prefWidth="180.0"
+            style="-fx-background-color: #2e7d50; -fx-text-fill: white; -fx-font-weight: bold;"/>
+
+    <Label fx:id="statusLabel"
+           layoutX="370.0" layoutY="268.0"
+           prefWidth="600.0"
+           style="-fx-text-fill: #24543b; -fx-font-size: 13px;"/>
+
+    <Label text="Shift Assignment Records"
+           layoutX="40.0" layoutY="325.0"
+           style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="shiftTable"
+               layoutX="40.0" layoutY="365.0"
+               prefWidth="1020.0"
+               prefHeight="290.0">
+
+        <columns>
+            <TableColumn fx:id="workerIdColumn"
+                         text="Worker ID"
+                         prefWidth="250.0"/>
+
+            <TableColumn fx:id="shiftColumn"
+                         text="Shift"
+                         prefWidth="230.0"/>
+
+            <TableColumn fx:id="machineLineColumn"
+                         text="Machine Line"
+                         prefWidth="270.0"/>
+
+            <TableColumn fx:id="dateColumn"
+                         text="Assignment Date"
+                         prefWidth="250.0"/>
+        </columns>
+    </TableView>
+
+    <Button text="Back to Dashboard"
+            onAction="#backToDashboard"
+            layoutX="40.0" layoutY="680.0"
+            prefWidth="170.0"
+            style="-fx-background-color: #455a64; -fx-text-fill: white;"/>
+
+</AnchorPane>

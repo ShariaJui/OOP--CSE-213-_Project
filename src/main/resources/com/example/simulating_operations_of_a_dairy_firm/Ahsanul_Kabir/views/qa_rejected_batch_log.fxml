@@ -1,0 +1,116 @@
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.QARejectedBatchLogController"
+            prefWidth="1100.0"
+            prefHeight="750.0"
+            style="-fx-background-color: #f3f7f4;">
+
+    <Label text="Rejected Batch Logs"
+           layoutX="35.0"
+           layoutY="15.0"
+           style="-fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: #24543b;"/>
+
+    <Label text="Batch ID"
+           layoutX="40.0"
+           layoutY="70.0"/>
+
+    <TextField fx:id="batchIdField"
+               promptText="Enter existing batch ID"
+               layoutX="220.0"
+               layoutY="65.0"
+               prefWidth="280.0"/>
+
+    <Label text="Rejection Reason"
+           layoutX="40.0"
+           layoutY="120.0"/>
+
+    <TextArea fx:id="rejectionReasonArea"
+              promptText="Explain why the batch was rejected"
+              layoutX="220.0"
+              layoutY="115.0"
+              prefWidth="350.0"
+              prefHeight="70.0"
+              wrapText="true"/>
+
+    <Label text="Rejected Quantity"
+           layoutX="40.0"
+           layoutY="205.0"/>
+
+    <TextField fx:id="rejectedQuantityField"
+               promptText="Enter rejected quantity"
+               layoutX="220.0"
+               layoutY="200.0"
+               prefWidth="280.0"/>
+
+    <Label text="Inspector ID"
+           layoutX="40.0"
+           layoutY="255.0"/>
+
+    <TextField fx:id="inspectorIdField"
+               promptText="Enter inspector ID"
+               layoutX="220.0"
+               layoutY="250.0"
+               prefWidth="280.0"/>
+
+    <Button text="Save Rejected Batch"
+            onAction="#saveRejectedBatch"
+            layoutX="220.0"
+            layoutY="310.0"
+            prefWidth="190.0"
+            style="-fx-background-color: #b23b3b; -fx-text-fill: white; -fx-font-weight: bold;"/>
+
+    <Label fx:id="statusLabel"
+           layoutX="430.0"
+           layoutY="318.0"
+           prefWidth="550.0"
+           style="-fx-text-fill: #24543b;"/>
+
+    <Label text="Rejected Batch History"
+           layoutX="40.0"
+           layoutY="370.0"
+           style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="rejectedBatchTable"
+               layoutX="40.0"
+               layoutY="405.0"
+               prefWidth="1020.0"
+               prefHeight="240.0">
+
+        <columns>
+            <TableColumn fx:id="batchIdColumn"
+                         text="Batch ID"
+                         prefWidth="150.0"/>
+
+            <TableColumn fx:id="reasonColumn"
+                         text="Rejection Reason"
+                         prefWidth="300.0"/>
+
+            <TableColumn fx:id="quantityColumn"
+                         text="Rejected Quantity"
+                         prefWidth="170.0"/>
+
+            <TableColumn fx:id="inspectorColumn"
+                         text="Inspector ID"
+                         prefWidth="150.0"/>
+
+            <TableColumn fx:id="dateColumn"
+                         text="Rejection Date"
+                         prefWidth="250.0"/>
+        </columns>
+    </TableView>
+
+    <Button text="Back to QA Dashboard"
+            onAction="#backToDashboard"
+            layoutX="40.0"
+            layoutY="680.0"
+            prefWidth="190.0"
+            style="-fx-background-color: #455a64; -fx-text-fill: white;"/>
+
+</AnchorPane>

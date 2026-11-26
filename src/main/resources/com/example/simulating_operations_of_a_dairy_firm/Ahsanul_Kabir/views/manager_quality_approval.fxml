@@ -1,0 +1,76 @@
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="750.0" prefWidth="1100.0"
+            style="-fx-background-color: #f0f7f4;"
+            xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.ManagerQualityApprovalController">
+
+    <VBox spacing="12"
+          AnchorPane.topAnchor="20"
+          AnchorPane.bottomAnchor="20"
+          AnchorPane.leftAnchor="30"
+          AnchorPane.rightAnchor="30">
+
+        <Button text="Back to Dashboard"
+                onAction="#backToDashboard"
+                prefWidth="170"
+                style="-fx-background-color: #596b63; -fx-text-fill: white;"/>
+
+        <Label text="Record Quality Approval"
+               style="-fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: #185c40;"/>
+
+        <Label text="Batch ID"/>
+        <TextField fx:id="batchIdField"
+                   promptText="Enter batch ID"
+                   prefWidth="350"/>
+
+        <Label text="Approval Status"/>
+        <ComboBox fx:id="approvalComboBox"
+                  promptText="Select approval status"
+                  prefWidth="350"/>
+
+        <Label text="Approval Note"/>
+        <TextArea fx:id="noteArea"
+                  promptText="Enter approval or rejection reason"
+                  prefWidth="450"
+                  prefHeight="90"/>
+
+        <Button text="Save Quality Approval"
+                onAction="#saveApproval"
+                prefWidth="220"
+                style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-weight: bold;"/>
+
+        <Label fx:id="statusLabel"
+               wrapText="true"
+               style="-fx-text-fill: #185c40; -fx-font-weight: bold;"/>
+
+        <Label text="Quality Approval Records"
+               style="-fx-font-size: 19px; -fx-font-weight: bold; -fx-text-fill: #185c40;"/>
+
+        <TableView fx:id="approvalTable" VBox.vgrow="ALWAYS">
+            <columns>
+
+                <TableColumn fx:id="batchIdColumn"
+                             text="Batch ID"
+                             prefWidth="190"/>
+
+                <TableColumn fx:id="statusColumn"
+                             text="Approval Status"
+                             prefWidth="160"/>
+
+                <TableColumn fx:id="noteColumn"
+                             text="Approval Note"
+                             prefWidth="350"/>
+
+                <TableColumn fx:id="dateColumn"
+                             text="Date Recorded"
+                             prefWidth="200"/>
+
+            </columns>
+        </TableView>
+
+    </VBox>
+
+</AnchorPane>
