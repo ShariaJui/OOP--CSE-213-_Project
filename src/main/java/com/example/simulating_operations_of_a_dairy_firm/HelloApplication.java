@@ -1,19 +1,37 @@
 package com.example.simulating_operations_of_a_dairy_firm;
 
+import com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.DataManager;
+
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 
-import java.io.IOException;
-
 public class HelloApplication extends Application {
+
     @Override
-    public void start(Stage stage) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("hello-view.fxml"));
-        Scene scene = new Scene(fxmlLoader.load(), 320, 240);
-        stage.setTitle("Hello!");
+    public void start(Stage stage) throws Exception {
+
+        DataManager.loadAllData();
+
+        FXMLLoader loader = new FXMLLoader(
+                getClass().getResource(
+                        "/com/example/simulating_operations_of_a_dairy_firm/Ahsanul_Kabir/views/role-selection.fxml"
+                )
+        );
+
+        Scene scene = new Scene(loader.load(), 1100, 750);
+
+        stage.setTitle("Dairy Firm Operations Management System");
         stage.setScene(scene);
+
+        stage.setMinWidth(900);
+        stage.setMinHeight(650);
+
         stage.show();
+    }
+
+    public static void main(String[] args) {
+        launch(args);
     }
 }
