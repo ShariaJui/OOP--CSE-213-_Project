@@ -1,14 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.milk_collection_officer.MilkCollectionOfficerDashboardController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="560.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.milk_collection_officer.MilkCollectionOfficerDashboardController">
+   <children>
+      <Label fx:id="milkCollectionOfficerDashboardLabel" layoutX="180.0" layoutY="29.0" text="Milk Collection Officer Dashboard">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="welcomeMilkCollectionOfficer" layoutX="86.0" layoutY="74.0" prefHeight="74.0" prefWidth="198.0" text="Welcome, Milk Collection Officer" textFill="#9c9494" />
+      <Button layoutX="86.0" layoutY="169.0" mnemonicParsing="false" onAction="#recordMilkEntryOA" prefHeight="26.0" prefWidth="198.0" text="Record Farmer Milk Entry" />
+      <Button layoutX="86.0" layoutY="202.0" mnemonicParsing="false" onAction="#issueReceiptOA" prefHeight="26.0" prefWidth="198.0" text="Issue Farmer Receipt" />
+      <Button layoutX="86.0" layoutY="235.0" mnemonicParsing="false" onAction="#qualityTestOA" prefHeight="26.0" prefWidth="198.0" text="Log Sample Quality Test" />
+      <Button layoutX="86.0" layoutY="267.0" mnemonicParsing="false" onAction="#scheduleTruckOA" prefHeight="26.0" prefWidth="198.0" text="Schedule Daily Route Truck" />
+      <Button layoutX="86.0" layoutY="300.0" mnemonicParsing="false" onAction="#recordRejectedBatchOA" prefHeight="26.0" prefWidth="198.0" text="Record Rejected Batch" />
+      <Button layoutX="86.0" layoutY="334.0" mnemonicParsing="false" onAction="#dailyTotalCollectionOA" prefHeight="26.0" prefWidth="198.0" text="View Total Daily Collection" />
+      <Button layoutX="86.0" layoutY="368.0" mnemonicParsing="false" onAction="#updateStorageTankOA" prefHeight="26.0" prefWidth="198.0" text="Update Storage Tank Status" />
+      <Button layoutX="86.0" layoutY="403.0" mnemonicParsing="false" onAction="#maintenanceIssueOA" text="Log Equipment Maintenance Issue" />
+      <Button layoutX="86.0" layoutY="437.0" mnemonicParsing="false" onAction="#logoutMilkCollectionOfficerOA" prefHeight="26.0" prefWidth="198.0" text="Logout" />
+   </children>
 </AnchorPane>
