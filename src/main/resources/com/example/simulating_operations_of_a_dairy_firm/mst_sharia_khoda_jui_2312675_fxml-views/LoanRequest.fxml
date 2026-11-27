@@ -9,8 +9,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane prefHeight="461.0" prefWidth="602.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.dairy_farmer.LoanRequestController">
+<AnchorPane prefHeight="491.0" prefWidth="602.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.dairy_farmer.LoanRequestController">
    <children>
       <Label layoutX="174.0" layoutY="28.0" text="Request For Micro-Loan/Advance">
          <font>
@@ -31,5 +30,6 @@
         </columns>
       </TableView>
       <ComboBox fx:id="repaymentTermsCB" layoutX="426.0" layoutY="85.0" prefWidth="150.0" promptText="Select Duration" />
+      <Button layoutX="242.0" layoutY="436.0" mnemonicParsing="false" onAction="#backToDashboardOnAction" text="Back To Dashboard" />
    </children>
 </AnchorPane>

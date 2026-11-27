@@ -7,7 +7,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="446.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.milk_collection_officer.RecordRejectedBatchController">
    <children>
       <Label layoutX="190.0" layoutY="26.0" text="Record Rejected Milk Batch">
@@ -23,5 +22,6 @@
       <ComboBox fx:id="rejectedFarmerIdCB" layoutX="216.0" layoutY="98.0" prefWidth="150.0" />
       <ComboBox fx:id="rejectionReasonCB" layoutX="251.0" layoutY="179.0" prefWidth="150.0" />
       <TextField fx:id="rejectedVolumeFieldTF" layoutX="283.0" layoutY="139.0" />
+      <Button layoutX="230.0" layoutY="389.0" mnemonicParsing="false" onAction="#backToDashboardOnAction" text="Back To Dashboard " />
    </children>
 </AnchorPane>

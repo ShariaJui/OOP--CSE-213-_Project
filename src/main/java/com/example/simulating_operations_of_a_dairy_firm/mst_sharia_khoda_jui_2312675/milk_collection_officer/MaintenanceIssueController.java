@@ -16,4 +16,8 @@ public class MaintenanceIssueController {
     @javafx.fxml.FXML
     public void submitMaintenanceIssueOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

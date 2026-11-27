@@ -7,8 +7,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane prefHeight="413.0" prefWidth="590.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.milk_collection_officer.MaintenanceIssueController">
+<AnchorPane prefHeight="467.0" prefWidth="590.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.milk_collection_officer.MaintenanceIssueController">
    <children>
       <Label layoutX="151.0" layoutY="34.0" text="Log Equipment Maintenance Issue">
          <font>
@@ -21,5 +20,6 @@
       <Button layoutX="211.0" layoutY="278.0" mnemonicParsing="false" onAction="#submitMaintenanceIssueOA" text="Submit Maintenance Issue" />
       <TextArea fx:id="issueDescriptionTA" layoutX="132.0" layoutY="182.0" prefHeight="70.0" prefWidth="330.0" />
       <ComboBox fx:id="selectEquipmentCB" layoutX="240.0" layoutY="113.0" prefHeight="26.0" prefWidth="179.0" promptText="Chiller / Scale" />
+      <Button layoutX="229.0" layoutY="406.0" mnemonicParsing="false" onAction="#backToDashboardOnAction" text="Back To Dashboard" />
    </children>
 </AnchorPane>

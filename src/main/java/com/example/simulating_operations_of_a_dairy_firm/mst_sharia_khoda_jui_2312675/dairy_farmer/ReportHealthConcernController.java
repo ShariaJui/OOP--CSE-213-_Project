@@ -18,4 +18,8 @@ public class ReportHealthConcernController {
     @javafx.fxml.FXML
     public void submitHealthReportOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

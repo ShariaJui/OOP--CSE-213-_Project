@@ -8,8 +8,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane prefHeight="478.0" prefWidth="627.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.dairy_farmer.PaymentHistoryController">
+<AnchorPane prefHeight="518.0" prefWidth="627.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.dairy_farmer.PaymentHistoryController">
    <children>
       <Label layoutX="195.0" layoutY="21.0" text="View Daily Payment History">
          <font>
@@ -30,5 +29,6 @@
             <TableColumn fx:id="totalAmountTC" prefWidth="134.39999389648438" text="Total Amount" />
         </columns>
       </TableView>
+      <Button layoutX="256.0" layoutY="466.0" mnemonicParsing="false" onAction="#backToDashboardOnAction" text="Back To Dashboard" />
    </children>
 </AnchorPane>

@@ -7,7 +7,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="453.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.milk_collection_officer.IssueReceiptController">
    <children>
       <Label layoutX="188.0" layoutY="29.0" text="Issue Farmer Digital Receipt">
@@ -19,5 +18,6 @@
       <ComboBox fx:id="receiptFarmerIdCB" layoutX="188.0" layoutY="124.0" prefWidth="150.0" />
       <Button layoutX="389.0" layoutY="124.0" mnemonicParsing="false" onAction="#issueReceiptOA" text="Issue Farmer Receipt" />
       <TextArea fx:id="receiptPreviewTA" layoutX="82.0" layoutY="196.0" prefHeight="162.0" prefWidth="438.0" promptText=" Receipt Preview" />
+      <Button layoutX="242.0" layoutY="388.0" mnemonicParsing="false" onAction="#backToDashboardOnAction" text="Back To Dashboard" />
    </children>
 </AnchorPane>

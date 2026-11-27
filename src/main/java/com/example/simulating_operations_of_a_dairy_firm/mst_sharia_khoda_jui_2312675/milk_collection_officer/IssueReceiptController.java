@@ -13,4 +13,8 @@ public class IssueReceiptController {
     @javafx.fxml.FXML
     public void issueReceiptOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

@@ -13,4 +13,8 @@ public class QualityFeedbackController {
     @javafx.fxml.FXML
     public void sendQualityFeedbackOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

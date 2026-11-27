@@ -6,7 +6,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="470.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.dairy_farmer.QualityFeedbackController">
    <children>
       <Label layoutX="200.0" layoutY="32.0" text="Submit Quality Feedback">
@@ -18,5 +17,6 @@
       <Label fx:id="qualityFeedbackStatus" layoutX="205.0" layoutY="342.0" prefHeight="54.0" prefWidth="173.0" />
       <TextArea fx:id="qualityFeedbackTA" layoutX="54.0" layoutY="135.0" prefHeight="120.0" prefWidth="498.0" promptText="Enter feedback" />
       <Button layoutX="238.0" layoutY="302.0" mnemonicParsing="false" onAction="#sendQualityFeedbackOA" prefHeight="26.0" prefWidth="102.0" text="Send Feedback" />
+      <Button layoutX="232.0" layoutY="420.0" mnemonicParsing="false" onAction="#backToDashboardOnAction" text="Back To Dashboard" />
    </children>
 </AnchorPane>

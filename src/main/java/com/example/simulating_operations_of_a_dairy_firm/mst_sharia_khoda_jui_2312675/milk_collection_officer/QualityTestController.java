@@ -18,4 +18,8 @@ public class QualityTestController {
     @javafx.fxml.FXML
     public void submitQualityTestResultsOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

@@ -18,4 +18,8 @@ public class RecordRejectedBatchController {
     @javafx.fxml.FXML
     public void logRejectionOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

@@ -7,7 +7,6 @@
 <?import javafx.scene.layout.VBox?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="456.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.milk_collection_officer.DailyCollectionTotalController">
    <children>
       <Label layoutX="142.0" layoutY="30.0" text="View Total Daily Collection &amp; Summary">
@@ -25,5 +24,6 @@
             <Label fx:id="avgPhLabel" prefHeight="53.0" prefWidth="283.0" text="Average pH Level : 0.0" />
          </children>
       </VBox>
+      <Button layoutX="240.0" layoutY="400.0" mnemonicParsing="false" onAction="#backToDashboardOnAction" text="Back To Dashboard" />
    </children>
 </AnchorPane>

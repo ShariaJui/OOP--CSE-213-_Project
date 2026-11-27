@@ -19,4 +19,8 @@ public class CollectionScheduleController {
     @javafx.fxml.FXML
     public void refreshCollectionScheduleOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

@@ -7,7 +7,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="443.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.milk_collection_officer.UpdateStorageTankController">
    <children>
       <Label layoutX="188.0" layoutY="30.0" text="Update Tank Storage Status">
@@ -23,5 +22,6 @@
       <TextField fx:id="tankVolumeTF" layoutX="278.0" layoutY="147.0" />
       <TextField fx:id="tankTemperatureTF" layoutX="285.0" layoutY="188.0" />
       <Button layoutX="240.0" layoutY="245.0" mnemonicParsing="false" onAction="#updateTankStatusOA" text="Update Tank Status" />
+      <Button layoutX="241.0" layoutY="382.0" mnemonicParsing="false" onAction="#backToDashboardOnAction" text="Back To Dashboard" />
    </children>
 </AnchorPane>

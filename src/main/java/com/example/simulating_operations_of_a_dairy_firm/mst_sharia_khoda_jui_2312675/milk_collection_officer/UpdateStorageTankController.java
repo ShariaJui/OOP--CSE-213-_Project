@@ -18,4 +18,8 @@ public class UpdateStorageTankController {
     @javafx.fxml.FXML
     public void updateTankStatusOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

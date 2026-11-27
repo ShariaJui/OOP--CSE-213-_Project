@@ -17,4 +17,8 @@ public class DailyCollectionTotalController {
     @javafx.fxml.FXML
     public void generateCollectionSummaryOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

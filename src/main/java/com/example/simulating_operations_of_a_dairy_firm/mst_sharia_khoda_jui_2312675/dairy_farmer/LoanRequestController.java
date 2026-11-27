@@ -24,4 +24,8 @@ public class LoanRequestController {
     @javafx.fxml.FXML
     public void submitLoanRequestOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

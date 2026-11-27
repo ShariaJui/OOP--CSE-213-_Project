@@ -20,4 +20,8 @@ public class RecordMilkEntryController {
     @javafx.fxml.FXML
     public void saveMilkEntryOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

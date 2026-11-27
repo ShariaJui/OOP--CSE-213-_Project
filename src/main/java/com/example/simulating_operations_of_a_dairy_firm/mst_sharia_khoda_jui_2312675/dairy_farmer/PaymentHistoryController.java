@@ -27,4 +27,8 @@ public class PaymentHistoryController {
     @javafx.fxml.FXML
     public void viewPaymentHistoryOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

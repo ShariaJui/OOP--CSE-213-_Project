@@ -9,8 +9,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane prefHeight="496.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.dairy_farmer.OrderCattleFeedController">
+<AnchorPane prefHeight="524.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.dairy_farmer.OrderCattleFeedController">
    <children>
       <Label layoutX="234.0" layoutY="27.0" text="Order Cattle Feed">
          <font>
@@ -31,5 +30,6 @@
             <TableColumn fx:id="orderStatusTC" prefWidth="127.19989013671875" text="Status" />
         </columns>
       </TableView>
+      <Button layoutX="252.0" layoutY="473.0" mnemonicParsing="false" onAction="#backToDashboardOnAction" text="Back To Dashboard" />
    </children>
 </AnchorPane>

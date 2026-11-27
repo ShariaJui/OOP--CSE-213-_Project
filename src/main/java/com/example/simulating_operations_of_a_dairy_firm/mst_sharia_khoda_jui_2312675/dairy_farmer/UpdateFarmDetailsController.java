@@ -17,4 +17,8 @@ public class UpdateFarmDetailsController {
     @javafx.fxml.FXML
     public void saveChangesOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

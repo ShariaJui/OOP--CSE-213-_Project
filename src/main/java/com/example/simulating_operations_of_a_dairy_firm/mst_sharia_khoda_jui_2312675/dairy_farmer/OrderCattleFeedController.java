@@ -24,4 +24,8 @@ public class OrderCattleFeedController {
     @javafx.fxml.FXML
     public void submitFeedOrderOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

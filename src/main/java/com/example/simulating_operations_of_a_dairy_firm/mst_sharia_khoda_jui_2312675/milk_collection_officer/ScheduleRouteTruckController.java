@@ -21,4 +21,8 @@ public class ScheduleRouteTruckController {
     @javafx.fxml.FXML
     public void confirmRouteScheduleOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

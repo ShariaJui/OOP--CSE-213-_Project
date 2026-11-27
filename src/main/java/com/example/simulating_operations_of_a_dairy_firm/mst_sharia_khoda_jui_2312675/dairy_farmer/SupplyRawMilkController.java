@@ -26,4 +26,8 @@ public class SupplyRawMilkController {
     @javafx.fxml.FXML
     public void submitMilkSupplyOA(ActionEvent actionEvent) {
     }
+
+    @javafx.fxml.FXML
+    public void backToDashboardOnAction(ActionEvent actionEvent) {
+    }
 }

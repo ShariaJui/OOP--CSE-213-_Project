@@ -8,8 +8,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
-<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.milk_collection_officer.ScheduleRouteTruckController">
+<AnchorPane prefHeight="413.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.milk_collection_officer.ScheduleRouteTruckController">
    <children>
       <Label layoutX="190.0" layoutY="24.0" text="Schedule Daily Route Truck">
          <font>
@@ -26,5 +25,6 @@
       <ComboBox fx:id="driverIdCB" layoutX="212.0" layoutY="129.0" prefHeight="26.0" prefWidth="175.0" />
       <TextField fx:id="routeLocationTF" layoutX="225.0" layoutY="167.0" prefHeight="26.0" prefWidth="162.0" />
       <DatePicker fx:id="dailyRouteScheduleDateDP" layoutX="236.0" layoutY="207.0" />
+      <Button layoutX="240.0" layoutY="373.0" mnemonicParsing="false" onAction="#backToDashboardOnAction" text="Back To Dashboard" />
    </children>
 </AnchorPane>

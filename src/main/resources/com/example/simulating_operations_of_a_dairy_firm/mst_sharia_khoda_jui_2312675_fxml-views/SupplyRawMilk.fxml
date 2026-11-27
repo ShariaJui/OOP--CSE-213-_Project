@@ -9,7 +9,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Font?>
 
-
 <AnchorPane prefHeight="533.0" prefWidth="603.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.dairy_farmer.SupplyRawMilkController">
    <children>
       <Label fx:id="supplyRawMilkPortalLabel" layoutX="241.0" layoutY="28.0" text="Supply Raw Milk">
@@ -25,12 +24,13 @@
       <DatePicker fx:id="milkSupplyDateDP" layoutX="149.0" layoutY="156.0" prefHeight="26.0" prefWidth="197.0" />
       <Button layoutX="434.0" layoutY="91.0" mnemonicParsing="false" onAction="#submitMilkSupplyOA" text="Submit Milk Supply" />
       <Label fx:id="submitMilkStatusLabel" layoutX="433.0" layoutY="129.0" prefHeight="38.0" prefWidth="118.0" />
-      <TableView fx:id="supplyRawMilkTV" layoutX="63.0" layoutY="254.0" prefHeight="200.0" prefWidth="490.0">
+      <TableView fx:id="supplyRawMilkTV" layoutX="62.0" layoutY="238.0" prefHeight="200.0" prefWidth="490.0">
         <columns>
           <TableColumn fx:id="supplyDateTC" prefWidth="166.40003204345703" text="Supply Date" />
           <TableColumn fx:id="milkQuantityTC" prefWidth="164.79998779296875" text="Milk Quantity" />
             <TableColumn fx:id="fatPercentageTC" prefWidth="158.39993286132812" text="Fat Percentage" />
         </columns>
       </TableView>
+      <Button layoutX="241.0" layoutY="476.0" mnemonicParsing="false" onAction="#backToDashboardOnAction" text="Back To Dashboard" />
    </children>
 </AnchorPane>
