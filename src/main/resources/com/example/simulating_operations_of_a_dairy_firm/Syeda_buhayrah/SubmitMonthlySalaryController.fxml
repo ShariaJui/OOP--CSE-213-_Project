@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.SubmitMonthlySalaryController"
+            prefHeight="650.0" prefWidth="850.0">
+
+    <children>
+
+        <!-- Title -->
+        <Text layoutX="260.0" layoutY="45.0"
+              text="Submit Monthly Salary Record"
+              style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+        <!-- Employee ID -->
+        <Text layoutX="90.0" layoutY="105.0"
+              text="Employee ID"/>
+
+        <TextField fx:id="employeeIdField"
+                   layoutX="230.0" layoutY="85.0"
+                   prefWidth="220.0"
+                   promptText="Enter Employee ID"/>
+
+        <!-- Employee Name -->
+        <Text layoutX="90.0" layoutY="155.0"
+              text="Employee Name"/>
+
+        <TextField fx:id="employeeNameField"
+                   layoutX="230.0" layoutY="135.0"
+                   prefWidth="220.0"
+                   promptText="Enter Employee Name"/>
+
+        <!-- Salary Month -->
+        <Text layoutX="90.0" layoutY="205.0"
+              text="Salary Month"/>
+
+        <DatePicker fx:id="salaryMonthPicker"
+                    layoutX="230.0" layoutY="185.0"
+                    prefWidth="220.0"
+                    promptText="Select Month"/>
+
+        <!-- Base Salary -->
+        <Text layoutX="90.0" layoutY="255.0"
+              text="Base Salary"/>
+
+        <TextField fx:id="baseSalaryField"
+                   layoutX="230.0" layoutY="235.0"
+                   prefWidth="220.0"
+                   promptText="Enter Base Salary"/>
+
+        <!-- Overtime Hours -->
+        <Text layoutX="90.0" layoutY="305.0"
+              text="Overtime Hours"/>
+
+        <TextField fx:id="overtimeHoursField"
+                   layoutX="230.0" layoutY="285.0"
+                   prefWidth="220.0"
+                   promptText="Enter Overtime Hours"/>
+
+        <!-- Overtime Rate -->
+        <Text layoutX="90.0" layoutY="355.0"
+              text="Overtime Rate / Hour"/>
+
+        <TextField fx:id="overtimeRateField"
+                   layoutX="230.0" layoutY="335.0"
+                   prefWidth="220.0"
+                   promptText="Enter Hourly Rate"/>
+
+        <!-- Deductions -->
+        <Text layoutX="90.0" layoutY="405.0"
+              text="Deductions"/>
+
+        <TextField fx:id="deductionsField"
+                   layoutX="230.0" layoutY="385.0"
+                   prefWidth="220.0"
+                   promptText="Enter Deductions"/>
+
+        <!-- Calculate Button -->
+        <Button layoutX="230.0" layoutY="435.0"
+                text="Calculate Salary"
+                onAction="#calculateSalaryOA"
+                prefWidth="220.0"
+                prefHeight="35.0"/>
+
+        <!-- Gross Salary -->
+        <Text layoutX="520.0" layoutY="105.0"
+              text="Gross Salary"
+              style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+        <Text fx:id="grossSalaryLabel"
+              layoutX="520.0" layoutY="140.0"
+              text="0.00"
+              style="-fx-font-size: 18px;"/>
+
+        <!-- Net Salary -->
+        <Text layoutX="520.0" layoutY="205.0"
+              text="Net Salary"
+              style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+        <Text fx:id="netSalaryLabel"
+              layoutX="520.0" layoutY="240.0"
+              text="0.00"
+              style="-fx-font-size: 18px;"/>
+
+        <!-- Approval Status -->
+        <Text layoutX="520.0" layoutY="305.0"
+              text="Approval Status"
+              style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+        <Text fx:id="approvalStatusLabel"
+              layoutX="520.0" layoutY="340.0"
+              text="Pending Finance Approval"
+              style="-fx-font-size: 14px;"/>
+
+        <!-- Submit Button -->
+        <Button layoutX="230.0" layoutY="495.0"
+                text="Submit Salary Record"
+                onAction="#submitSalaryOA"
+                prefWidth="220.0"
+                prefHeight="40.0"/>
+
+        <!-- Message -->
+        <Text fx:id="messageLabel"
+              layoutX="150.0" layoutY="575.0"
+              text=""
+              style="-fx-font-size: 14px;"/>
+
+    </children>
+
+</AnchorPane>

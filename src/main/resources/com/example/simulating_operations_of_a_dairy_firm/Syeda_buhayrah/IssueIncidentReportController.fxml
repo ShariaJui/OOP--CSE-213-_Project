@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.IssueIncidentReportController"
+            prefHeight="750.0" prefWidth="650.0">
+
+    <children>
+
+        <Label text="Workplace Incident Report"
+               layoutX="180.0" layoutY="20.0"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <Label text="Incident Date:"
+               layoutX="40.0" layoutY="85.0"/>
+        <DatePicker fx:id="incidentDatePicker"
+                    layoutX="200.0" layoutY="80.0"
+                    prefWidth="350.0"/>
+
+        <Label text="Incident Type:"
+               layoutX="40.0" layoutY="135.0"/>
+        <ComboBox fx:id="incidentTypeComboBox"
+                  layoutX="200.0" layoutY="130.0"
+                  prefWidth="350.0"
+                  promptText="Select incident type"/>
+
+        <Label text="Incident Location:"
+               layoutX="40.0" layoutY="185.0"/>
+        <TextField fx:id="locationField"
+                   layoutX="200.0" layoutY="180.0"
+                   prefWidth="350.0"
+                   promptText="Enter incident location"/>
+
+        <Label text="Incident Description:"
+               layoutX="40.0" layoutY="235.0"/>
+        <TextArea fx:id="descriptionArea"
+                  layoutX="200.0" layoutY="230.0"
+                  prefWidth="350.0" prefHeight="85.0"
+                  promptText="Describe what happened"/>
+
+        <Label text="Involved Staff:"
+               layoutX="40.0" layoutY="340.0"/>
+
+        <TableView fx:id="employeeTable"
+                   layoutX="40.0" layoutY="370.0"
+                   prefWidth="570.0" prefHeight="150.0"
+                   editable="true">
+
+            <columns>
+                <TableColumn fx:id="selectColumn"
+                             text="Select"
+                             prefWidth="70.0"/>
+                <TableColumn fx:id="idColumn"
+                             text="Employee ID"
+                             prefWidth="130.0"/>
+                <TableColumn fx:id="nameColumn"
+                             text="Employee Name"
+                             prefWidth="180.0"/>
+                <TableColumn fx:id="departmentColumn"
+                             text="Department"
+                             prefWidth="180.0"/>
+            </columns>
+        </TableView>
+
+        <CheckBox fx:id="selectAllCheckBox"
+                  text="Select All Staff"
+                  layoutX="40.0" layoutY="530.0"
+                  onAction="#selectAllEmployeesOA"/>
+
+        <Label text="Immediate Actions Taken:"
+               layoutX="40.0" layoutY="570.0"/>
+        <TextArea fx:id="actionsArea"
+                  layoutX="200.0" layoutY="565.0"
+                  prefWidth="350.0" prefHeight="75.0"
+                  promptText="Describe actions taken"/>
+
+        <Button text="Save Incident Report"
+                layoutX="240.0" layoutY="665.0"
+                prefWidth="180.0"
+                onAction="#saveIncidentReportOA"/>
+
+        <Label fx:id="messageLabel"
+               layoutX="40.0" layoutY="710.0"
+               prefWidth="570.0"
+               wrapText="true"/>
+
+    </children>
+</AnchorPane>

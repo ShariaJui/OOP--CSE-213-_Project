@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.ProcessLeaveApplicationController"
+            prefHeight="650.0" prefWidth="950.0">
+
+    <children>
+
+        <!-- Title -->
+        <Text layoutX="290.0" layoutY="45.0"
+              text="Process Leave Application"
+              style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+        <!-- Search Employee -->
+        <Text layoutX="70.0" layoutY="105.0"
+              text="Employee ID"/>
+
+        <TextField fx:id="searchField"
+                   layoutX="160.0"
+                   layoutY="85.0"
+                   prefWidth="180.0"
+                   promptText="Enter Employee ID"/>
+
+        <Button layoutX="365.0"
+                layoutY="85.0"
+                text="Search"
+                onAction="#searchApplicationOA"
+                prefWidth="100.0"/>
+
+        <!-- Leave Application Table -->
+        <TableView fx:id="leaveTable"
+                   layoutX="40.0"
+                   layoutY="150.0"
+                   prefWidth="870.0"
+                   prefHeight="350.0"
+                   editable="true">
+
+            <columns>
+
+                <TableColumn fx:id="idColumn"
+                             text="Employee ID"
+                             prefWidth="100.0"/>
+
+                <TableColumn fx:id="nameColumn"
+                             text="Employee Name"
+                             prefWidth="140.0"/>
+
+                <TableColumn fx:id="leaveTypeColumn"
+                             text="Leave Type"
+                             prefWidth="110.0"/>
+
+                <TableColumn fx:id="startDateColumn"
+                             text="Start Date"
+                             prefWidth="110.0"/>
+
+                <TableColumn fx:id="endDateColumn"
+                             text="End Date"
+                             prefWidth="110.0"/>
+
+                <TableColumn fx:id="reasonColumn"
+                             text="Reason"
+                             prefWidth="170.0"/>
+
+                <TableColumn fx:id="statusColumn"
+                             text="Status"
+                             prefWidth="130.0"/>
+
+            </columns>
+
+        </TableView>
+
+        <!-- Approve Button -->
+        <Button layoutX="250.0"
+                layoutY="530.0"
+                text="Approve"
+                onAction="#approveApplicationOA"
+                prefWidth="150.0"
+                prefHeight="35.0"/>
+
+        <!-- Reject Button -->
+        <Button layoutX="450.0"
+                layoutY="530.0"
+                text="Reject"
+                onAction="#rejectApplicationOA"
+                prefWidth="150.0"
+                prefHeight="35.0"/>
+
+        <!-- Save Button -->
+        <Button layoutX="650.0"
+                layoutY="530.0"
+                text="Save Changes"
+                onAction="#saveApplicationOA"
+                prefWidth="150.0"
+                prefHeight="35.0"/>
+
+        <!-- Message -->
+        <Text fx:id="messageLabel"
+              layoutX="250.0"
+              layoutY="600.0"
+              text=""
+              style="-fx-font-size: 14px;"/>
+
+    </children>
+
+</AnchorPane>

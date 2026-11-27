@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.ViewEmployeeDirectoryController"
+            prefHeight="550.0" prefWidth="700.0">
+
+    <children>
+
+        <Label text="Employee Directory"
+               layoutX="250.0" layoutY="25.0"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <Label text="Search Employee:"
+               layoutX="40.0" layoutY="100.0"/>
+
+        <TextField fx:id="searchField"
+                   layoutX="170.0" layoutY="95.0"
+                   prefWidth="250.0"
+                   promptText="Search by ID or name"
+                   onKeyReleased="#searchEmployeesOA"/>
+
+        <Label text="Department:"
+               layoutX="440.0" layoutY="100.0"/>
+
+        <ComboBox fx:id="departmentComboBox"
+                  layoutX="520.0" layoutY="95.0"
+                  prefWidth="150.0"
+                  promptText="All Departments"
+                  onAction="#filterByDepartmentOA"/>
+
+        <TableView fx:id="employeeTable"
+                   layoutX="40.0" layoutY="155.0"
+                   prefWidth="630.0" prefHeight="300.0">
+
+            <columns>
+
+                <TableColumn fx:id="idColumn"
+                             text="Employee ID"
+                             prefWidth="120.0"/>
+
+                <TableColumn fx:id="nameColumn"
+                             text="Employee Name"
+                             prefWidth="170.0"/>
+
+                <TableColumn fx:id="departmentColumn"
+                             text="Department"
+                             prefWidth="150.0"/>
+
+                <TableColumn fx:id="positionColumn"
+                             text="Position"
+                             prefWidth="110.0"/>
+
+                <TableColumn fx:id="statusColumn"
+                             text="Status"
+                             prefWidth="80.0"/>
+
+            </columns>
+        </TableView>
+
+        <Label fx:id="countLabel"
+               layoutX="40.0" layoutY="475.0"
+               text="Total Active Employees: 0"
+               style="-fx-font-weight: bold;"/>
+
+        <Button text="Clear Search"
+                layoutX="520.0" layoutY="470.0"
+                prefWidth="150.0"
+                onAction="#clearSearchOA"/>
+
+        <Label fx:id="messageLabel"
+               layoutX="40.0" layoutY="510.0"
+               prefWidth="630.0"/>
+
+    </children>
+</AnchorPane>
+

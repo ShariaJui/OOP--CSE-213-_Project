@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.LogEmployeeSafetyTrainingController"
+            prefHeight="650.0" prefWidth="850.0">
+
+    <children>
+
+        <!-- Title -->
+        <Text layoutX="235.0" layoutY="45.0"
+              text="Log Employee Safety Training"
+              style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+        <!-- Training Topic -->
+        <Text layoutX="90.0" layoutY="105.0"
+              text="Training Topic"/>
+
+        <ComboBox fx:id="trainingTopicComboBox"
+                  layoutX="230.0"
+                  layoutY="85.0"
+                  prefWidth="250.0"
+                  promptText="Select Training Topic"/>
+
+        <!-- Training Date -->
+        <Text layoutX="90.0" layoutY="155.0"
+              text="Training Date"/>
+
+        <DatePicker fx:id="trainingDatePicker"
+                    layoutX="230.0"
+                    layoutY="135.0"
+                    prefWidth="250.0"/>
+
+        <!-- Training Description -->
+        <Text layoutX="90.0" layoutY="205.0"
+              text="Training Details"/>
+
+        <TextArea fx:id="trainingDetailsArea"
+                  layoutX="230.0"
+                  layoutY="185.0"
+                  prefWidth="400.0"
+                  prefHeight="75.0"
+                  promptText="Enter training details"/>
+
+        <!-- Employee Selection -->
+        <Text layoutX="90.0" layoutY="300.0"
+              text="Select Participating Staff"
+              style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+        <!-- Employee Table -->
+        <TableView fx:id="employeeTable"
+                   layoutX="90.0"
+                   layoutY="320.0"
+                   prefWidth="670.0"
+                   prefHeight="210.0">
+
+            <columns>
+
+                <TableColumn fx:id="selectColumn"
+                             text="Select"
+                             prefWidth="80.0"/>
+
+                <TableColumn fx:id="idColumn"
+                             text="Employee ID"
+                             prefWidth="130.0"/>
+
+                <TableColumn fx:id="nameColumn"
+                             text="Employee Name"
+                             prefWidth="230.0"/>
+
+                <TableColumn fx:id="departmentColumn"
+                             text="Department"
+                             prefWidth="220.0"/>
+
+            </columns>
+
+        </TableView>
+
+        <!-- Select All -->
+        <CheckBox fx:id="selectAllCheckBox"
+                  layoutX="90.0"
+                  layoutY="550.0"
+                  text="Select All Employees"
+                  onAction="#selectAllEmployeesOA"/>
+
+        <!-- Save Training -->
+        <Button layoutX="320.0"
+                layoutY="585.0"
+                text="Save Training Record"
+                onAction="#saveTrainingOA"
+                prefWidth="200.0"
+                prefHeight="35.0"/>
+
+        <!-- Message -->
+        <Text fx:id="messageLabel"
+              layoutX="90.0"
+              layoutY="640.0"
+              text=""
+              style="-fx-font-size: 14px;"/>
+
+    </children>
+
+</AnchorPane>

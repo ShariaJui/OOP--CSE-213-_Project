@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.DailyAttendanceController"
+            prefHeight="600.0" prefWidth="850.0">
+
+    <children>
+
+        <!-- Title -->
+        <Text layoutX="275.0" layoutY="45.0"
+              text="Daily Employee Attendance"
+              style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+        <!-- Date Selection -->
+        <Text layoutX="100.0" layoutY="105.0"
+              text="Select Date"/>
+
+        <DatePicker fx:id="attendanceDatePicker"
+                    layoutX="200.0"
+                    layoutY="85.0"
+                    prefWidth="180.0"/>
+
+        <!-- Load Employees -->
+        <Button layoutX="410.0"
+                layoutY="85.0"
+                text="Load Employees"
+                onAction="#loadEmployeesOA"
+                prefWidth="140.0"/>
+
+        <!-- Attendance Table -->
+        <TableView fx:id="attendanceTable"
+                   layoutX="70.0"
+                   layoutY="150.0"
+                   prefWidth="710.0"
+                   prefHeight="310.0">
+
+            <columns>
+
+                <TableColumn fx:id="idColumn"
+                             text="Employee ID"
+                             prefWidth="120.0"/>
+
+                <TableColumn fx:id="nameColumn"
+                             text="Employee Name"
+                             prefWidth="200.0"/>
+
+                <TableColumn fx:id="departmentColumn"
+                             text="Department"
+                             prefWidth="170.0"/>
+
+                <TableColumn fx:id="statusColumn"
+                             text="Attendance Status"
+                             prefWidth="200.0"/>
+
+            </columns>
+
+        </TableView>
+
+        <!-- Mark All Present -->
+        <Button layoutX="170.0"
+                layoutY="490.0"
+                text="Mark All Present"
+                onAction="#markAllPresentOA"
+                prefWidth="160.0"
+                prefHeight="35.0"/>
+
+        <!-- Save Attendance -->
+        <Button layoutX="400.0"
+                layoutY="490.0"
+                text="Save Attendance"
+                onAction="#saveAttendanceOA"
+                prefWidth="160.0"
+                prefHeight="35.0"/>
+
+        <!-- Message -->
+        <Text fx:id="messageLabel"
+              layoutX="200.0"
+              layoutY="555.0"
+              text=""
+              style="-fx-font-size: 14px;"/>
+
+    </children>
+
+</AnchorPane>
