@@ -5,16 +5,16 @@ import java.util.UUID;
 public abstract class User implements Serializable {
     protected String userId;
     protected String name;
-    protected String bankAccount;
+    protected String role;
     protected String password;
 
     public static String loggedInUserId = "F-101";
     public static String loggedInUserRole = "";
 
-    public User (String userId, String name, String bankAccount, String password){
+    public User (String userId, String name, String role, String password){
         this.userId = password;
         this.name = name;
-        this.bankAccount = bankAccount;
+        this.role = role;
         this.password = password;
     }
 
@@ -37,12 +37,12 @@ public abstract class User implements Serializable {
         this.name = name;
     }
 
-    public String getBankAccount() {
-        return bankAccount;
+    public String getRole() {
+        return role;
     }
 
-    public void setBankAccount(String bankAccount) {
-        this.bankAccount = bankAccount;
+    public void setRole(String role) {
+        this.role = role;
     }
 
     public String getPassword() {
@@ -58,18 +58,13 @@ public abstract class User implements Serializable {
         return "User{" +
                 "userId='" + userId + '\'' +
                 ", name='" + name + '\'' +
-                ", bankAccount='" + bankAccount + '\'' +
+                ", role='" + role + '\'' +
                 ", password='" + password + '\'' +
                 '}';
     }
-    public void signUpExternal (String name,String bankAccount, String password){
-        this.userId = UUID.randomUUID().toString();
-        this.name = name;
-        this.bankAccount = bankAccount;
-        this.password = password;
-    }
+
 
     protected abstract boolean logout();
-    protected abstract boolean login(String UserType, String bankAccount,String password);
+    protected abstract boolean login(String userId, String role,String password);
     protected abstract boolean changePassword(String oldPassword, String newPassword);
 }
