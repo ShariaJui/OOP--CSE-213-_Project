@@ -12,22 +12,19 @@ public class HelloApplication extends Application {
     @Override
     public void start(Stage stage) throws Exception {
 
-        DataManager.loadAllData();
+        //DataManager.loadAllData();
 
         FXMLLoader loader = new FXMLLoader(
                 getClass().getResource(
-                        "/com/example/simulating_operations_of_a_dairy_firm/Ahsanul_Kabir/views/role-selection.fxml"
+                        "/com/example/simulating_operations_of_a_dairy_firm/LoginView.fxml"
                 )
         );
 
-        Scene scene = new Scene(loader.load(), 1100, 750);
+        Scene scene = new Scene(loader.load());
 
-        stage.setTitle("Dairy Firm Operations Management System");
+        stage.setTitle("Dairy Firm Operations System");
         stage.setScene(scene);
-
-        stage.setMinWidth(900);
-        stage.setMinHeight(650);
-
+        stage.centerOnScreen();
         stage.show();
     }
 
