@@ -1,6 +1,6 @@
 package com.example.simulating_operations_of_a_dairy_firm;
 
-import com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.DataManager;
+
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
@@ -12,7 +12,6 @@ public class HelloApplication extends Application {
     @Override
     public void start(Stage stage) throws Exception {
 
-        //DataManager.loadAllData();
 
         FXMLLoader loader = new FXMLLoader(
                 getClass().getResource(
