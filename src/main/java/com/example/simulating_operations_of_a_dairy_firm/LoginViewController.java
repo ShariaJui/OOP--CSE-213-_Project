@@ -55,7 +55,20 @@ public class LoginViewController {
             return;
         }
         boolean matched = false;
-        try (BufferedReader br = new BufferedReader(new FileReader("data/txt"))){
+        File userFile = new File("data/users.txt");
+        if (!userFile.exists()){
+            userFile = new File("users.txt");
+        }
+        if (!userFile.exists()){
+            try {
+                java.io.FileWriter fw = new java.io.FileWriter(userFile);
+                fw.write("F-101,1234,Dairy Farmer\n");
+                fw.write("O-201,1234,Milk Collection Officer\n");
+                fw.close();
+            } catch (IOException ignored) {
+            }
+        }
+        try (BufferedReader br = new BufferedReader(new FileReader(userFile))){
             String line;
             while ((line=br.readLine()) != null){
                 String[] parts = line.split(",");

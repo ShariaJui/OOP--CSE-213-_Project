@@ -39,8 +39,10 @@ public class OrderCattleFeedController {
     public void initialize(){
         feedOrders = FileManager.readAllObjects("FeedOrder.bin");
 
+        selectFeedTypeCB.getItems().addAll("Green Grass / Fodder","Dairy Concentrate Mix","Dry Hay/ Straw","Mineral & Vitamin Supplemont","Silage");
+
         cattleFeedTypeTC.setCellValueFactory(new PropertyValueFactory<>("cattleFeedType"));
-        feedQuantityTC.setCellValueFactory(new PropertyValueFactory<>("quantitiy"));
+        feedQuantityTC.setCellValueFactory(new PropertyValueFactory<>("quantity"));
         feedCostTC.setCellValueFactory(new PropertyValueFactory<>("cost"));
         orderStatusTC.setCellValueFactory(new PropertyValueFactory<>("status"));
 

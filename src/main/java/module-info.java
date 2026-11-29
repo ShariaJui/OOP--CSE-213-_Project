@@ -2,7 +2,6 @@
 module com.example.simulating_operations_of_a_dairy_firm {
     requires javafx.controls;
     requires javafx.fxml;
-    requires com.example.simulating_operations_of_a_dairy_firm;
 
     exports com.example.simulating_operations_of_a_dairy_firm
             to javafx.graphics, javafx.fxml;

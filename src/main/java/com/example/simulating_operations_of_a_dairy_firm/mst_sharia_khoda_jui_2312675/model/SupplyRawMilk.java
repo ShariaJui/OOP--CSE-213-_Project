@@ -4,13 +4,13 @@ import java.time.LocalDate;
 
 public class SupplyRawMilk implements Serializable {
     private String farmerId;
-    private double milkQuality;
+    private double milkQuantity;
     private double fatPercentage;
     private LocalDate supplyDate;
 
-    public SupplyRawMilk(String farmerId, double milkQuality, double fatPercentage, LocalDate supplyDate){
+    public SupplyRawMilk(String farmerId, double milkQuantity, double fatPercentage, LocalDate supplyDate){
         this.farmerId = farmerId;
-        this.milkQuality = milkQuality;
+        this.milkQuantity = milkQuantity;
         this.fatPercentage = fatPercentage;
         this.supplyDate = supplyDate;
     }
@@ -23,12 +23,12 @@ public class SupplyRawMilk implements Serializable {
         this.farmerId = farmerId;
     }
 
-    public double getMilkQuality() {
-        return milkQuality;
+    public double getMilkQuantity() {
+        return milkQuantity;
     }
 
-    public void setMilkQuality(double milkQuality) {
-        this.milkQuality = milkQuality;
+    public void setMilkQuantity(double milkQuality) {
+        this.milkQuantity = milkQuality;
     }
 
     public double getFatPercentage() {
@@ -51,7 +51,7 @@ public class SupplyRawMilk implements Serializable {
     public String toString() {
         return "SupplyRawMilk{" +
                 "farmerId='" + farmerId + '\'' +
-                ", milkQuality=" + milkQuality +
+                ", milkQuality=" + milkQuantity +
                 ", fatPercentage=" + fatPercentage +
                 ", supplyDate=" + supplyDate +
                 '}';

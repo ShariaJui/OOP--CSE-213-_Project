@@ -1,8 +1,6 @@
 package com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.dairy_farmer;
 import com.example.simulating_operations_of_a_dairy_firm.User;
 import com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.model.LoanRequest;
-import com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.model.ReportHealthConcern;
-import com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.model.SupplyRawMilk;
 import com.example.simulating_operations_of_a_dairy_firm.util.FileManager;
 
 import javafx.event.ActionEvent;
