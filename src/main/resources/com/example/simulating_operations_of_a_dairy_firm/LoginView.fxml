@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.LoginViewController">
+   <children>
+      <Label layoutX="223.0" layoutY="61.0" text="DAIRY FIRM">
+         <font>
+            <Font name="Californian FB Italic" size="30.0" />
+         </font>
+      </Label>
+      <Label layoutX="241.0" layoutY="124.0" text="Login to your account" />
+      <Label layoutX="177.0" layoutY="203.0" text="User ID :" />
+      <TextField fx:id="enterUserIdTF" layoutX="228.0" layoutY="198.0" prefHeight="26.0" prefWidth="184.0" promptText="Enter User ID" />
+      <Label layoutX="166.0" layoutY="240.0" text="Password :" />
+      <PasswordField fx:id="enterPasswordTF" layoutX="228.0" layoutY="236.0" prefHeight="26.0" prefWidth="184.0" promptText="Enter Password" />
+      <Label layoutX="131.0" layoutY="166.0" text="Select User Role :" />
+      <ComboBox fx:id="selectUserRoleCB" layoutX="228.0" layoutY="161.0" prefHeight="26.0" prefWidth="184.0" promptText="Choose User Role" />
+      <Label fx:id="loginErrorLabel" layoutX="191.0" layoutY="272.0" prefHeight="18.0" prefWidth="217.0" textFill="#f20303" />
+      <Button layoutX="271.0" layoutY="309.0" mnemonicParsing="false" onAction="#loginOA" prefHeight="26.0" prefWidth="62.0" text="Login" />
+   </children>
+</AnchorPane>

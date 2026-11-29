@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.Siam_Mahboob.Sales_Distribution_Officer.SubmitSalesForecastController">
+   <children>
+      <Label layoutX="252.0" layoutY="24.0" text="Submit Sales Forecast" />
+      <Label layoutX="71.0" layoutY="85.0" text="forecastId" />
+      <Label layoutX="50.0" layoutY="143.0" text="targetMonth" />
+      <Label layoutX="52.0" layoutY="209.0" text="productLine" />
+      <Label layoutX="84.0" layoutY="264.0" text="salesQuantity" />
+      <TextField fx:id="forecastIdTF" layoutX="151.0" layoutY="81.0" />
+      <TextField fx:id="targetMonthTF" layoutX="131.0" layoutY="139.0" />
+      <TextField fx:id="productLineTF" layoutX="132.0" layoutY="205.0" />
+      <TextField fx:id="salesQuantityTF" layoutX="207.0" layoutY="269.0" />
+      <Button layoutX="226.0" layoutY="312.0" mnemonicParsing="false" onAction="#submitButtonOA" text="submit" />
+   </children>
+</AnchorPane>
