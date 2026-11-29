@@ -1,3 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.ComboBox?>
 <?import javafx.scene.control.Label?>
@@ -6,137 +8,59 @@
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.QAPackagingIntegrityController"
-            prefWidth="1100.0"
-            prefHeight="750.0"
-            style="-fx-background-color: #f3f7f4;">
+<AnchorPane prefHeight="750.0" prefWidth="1100.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/26" fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.QAPackagingIntegrityController">
 
-    <Label text="Packaging Integrity Testing"
-           layoutX="35.0"
-           layoutY="15.0"
-           style="-fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: #24543b;"/>
+    <Label layoutX="35.0" layoutY="15.0" style="-fx-font-size: 25px;" text="Packaging Integrity Testing" />
 
-    <Label text="Batch ID"
-           layoutX="40.0"
-           layoutY="70.0"/>
+    <Label layoutX="40.0" layoutY="70.0" text="Batch ID" />
 
-    <TextField fx:id="batchIdField"
-               promptText="Enter existing batch ID"
-               layoutX="210.0"
-               layoutY="65.0"
-               prefWidth="250.0"/>
+    <TextField fx:id="batchIdField" layoutX="210.0" layoutY="65.0" prefWidth="250.0" promptText="Enter existing batch ID" />
 
-    <Label text="Packaging Type"
-           layoutX="40.0"
-           layoutY="120.0"/>
+    <Label layoutX="40.0" layoutY="120.0" text="Packaging Type" />
 
-    <ComboBox fx:id="packagingTypeComboBox"
-              promptText="Select packaging"
-              layoutX="210.0"
-              layoutY="115.0"
-              prefWidth="250.0"/>
+    <ComboBox fx:id="packagingTypeComboBox" layoutX="210.0" layoutY="115.0" prefWidth="250.0" promptText="Select packaging" />
 
-    <Label text="Seal Condition"
-           layoutX="40.0"
-           layoutY="170.0"/>
+    <Label layoutX="40.0" layoutY="170.0" text="Seal Condition" />
 
-    <ComboBox fx:id="sealConditionComboBox"
-              promptText="Select seal condition"
-              layoutX="210.0"
-              layoutY="165.0"
-              prefWidth="250.0"/>
+    <ComboBox fx:id="sealConditionComboBox" layoutX="210.0" layoutY="165.0" prefWidth="250.0" promptText="Select seal condition" />
 
-    <Label text="Leakage Status"
-           layoutX="40.0"
-           layoutY="220.0"/>
+    <Label layoutX="40.0" layoutY="220.0" text="Leakage Status" />
 
-    <ComboBox fx:id="leakageComboBox"
-              promptText="Select leakage status"
-              layoutX="210.0"
-              layoutY="215.0"
-              prefWidth="250.0"/>
+    <ComboBox fx:id="leakageComboBox" layoutX="210.0" layoutY="215.0" prefWidth="250.0" promptText="Select leakage status" />
 
-    <Label text="Packaging Damage"
-           layoutX="40.0"
-           layoutY="270.0"/>
+    <Label layoutX="40.0" layoutY="270.0" text="Packaging Damage" />
 
-    <ComboBox fx:id="damageComboBox"
-              promptText="Select damage status"
-              layoutX="210.0"
-              layoutY="265.0"
-              prefWidth="250.0"/>
+    <ComboBox fx:id="damageComboBox" layoutX="210.0" layoutY="265.0" prefWidth="250.0" promptText="Select damage status" />
 
-    <Label text="Test Result"
-           layoutX="40.0"
-           layoutY="320.0"/>
+    <Label layoutX="40.0" layoutY="320.0" text="Test Result" />
 
-    <ComboBox fx:id="resultComboBox"
-              promptText="Select test result"
-              layoutX="210.0"
-              layoutY="315.0"
-              prefWidth="250.0"/>
+    <ComboBox fx:id="resultComboBox" layoutX="210.0" layoutY="315.0" prefWidth="250.0" promptText="Select test result" />
 
-    <Button text="Save Test"
-            onAction="#saveIntegrityTest"
-            layoutX="210.0"
-            layoutY="365.0"
-            prefWidth="150.0"
-            style="-fx-background-color: #2e7d50; -fx-text-fill: white; -fx-font-weight: bold;"/>
+    <Button layoutX="210.0" layoutY="365.0" onAction="#saveIntegrityTest" prefWidth="150.0" text="Save Test" />
 
-    <Label fx:id="statusLabel"
-           layoutX="380.0"
-           layoutY="373.0"
-           prefWidth="600.0"
-           style="-fx-text-fill: #24543b;"/>
+    <Label fx:id="statusLabel" layoutX="380.0" layoutY="373.0" prefWidth="600.0" style="-fx-text-fill: #24543b;" />
 
-    <Label text="Packaging Integrity Test History"
-           layoutX="40.0"
-           layoutY="420.0"
-           style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+    <Label layoutX="40.0" layoutY="420.0" style="-fx-font-size: 18px;" text="Packaging Integrity Test History" />
 
-    <TableView fx:id="integrityTable"
-               layoutX="40.0"
-               layoutY="455.0"
-               prefWidth="1020.0"
-               prefHeight="190.0">
+    <TableView fx:id="integrityTable" layoutX="40.0" layoutY="455.0" prefHeight="190.0" prefWidth="1020.0">
 
         <columns>
-            <TableColumn fx:id="batchIdColumn"
-                         text="Batch ID"
-                         prefWidth="120.0"/>
+            <TableColumn fx:id="batchIdColumn" prefWidth="120.0" text="Batch ID" />
 
-            <TableColumn fx:id="packagingTypeColumn"
-                         text="Packaging"
-                         prefWidth="140.0"/>
+            <TableColumn fx:id="packagingTypeColumn" prefWidth="140.0" text="Packaging" />
 
-            <TableColumn fx:id="sealColumn"
-                         text="Seal"
-                         prefWidth="110.0"/>
+            <TableColumn fx:id="sealColumn" prefWidth="110.0" text="Seal" />
 
-            <TableColumn fx:id="leakageColumn"
-                         text="Leakage"
-                         prefWidth="140.0"/>
+            <TableColumn fx:id="leakageColumn" prefWidth="140.0" text="Leakage" />
 
-            <TableColumn fx:id="damageColumn"
-                         text="Damage"
-                         prefWidth="120.0"/>
+            <TableColumn fx:id="damageColumn" prefWidth="120.0" text="Damage" />
 
-            <TableColumn fx:id="resultColumn"
-                         text="Result"
-                         prefWidth="170.0"/>
+            <TableColumn fx:id="resultColumn" prefWidth="170.0" text="Result" />
 
-            <TableColumn fx:id="dateColumn"
-                         text="Test Date"
-                         prefWidth="220.0"/>
+            <TableColumn fx:id="dateColumn" prefWidth="220.0" text="Test Date" />
         </columns>
     </TableView>
 
-    <Button text="Back to QA Dashboard"
-            onAction="#backToDashboard"
-            layoutX="40.0"
-            layoutY="680.0"
-            prefWidth="190.0"
-            style="-fx-background-color: #455a64; -fx-text-fill: white;"/>
+    <Button layoutX="40.0" layoutY="680.0" onAction="#backToDashboard" prefWidth="190.0" text="Back to QA Dashboard" />
 
 </AnchorPane>

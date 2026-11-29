@@ -90,10 +90,10 @@ public class QANonConformanceController {
     @FXML
     private void saveNonConformance(ActionEvent event) {
 
-        String batchId = batchIdField.getText().trim();
-        String issue = issueArea.getText().trim();
+        String batchId = batchIdField.getText();
+        String issue = issueArea.getText();
         String severity = severityComboBox.getValue();
-        String correctiveAction = correctiveActionArea.getText().trim();
+        String correctiveAction = correctiveActionArea.getText();
 
         if (batchId.isEmpty()
                 || issue.isEmpty()

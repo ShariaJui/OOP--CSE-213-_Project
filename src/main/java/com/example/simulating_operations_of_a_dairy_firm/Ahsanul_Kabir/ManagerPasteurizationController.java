@@ -77,10 +77,10 @@ public class ManagerPasteurizationController {
     @FXML
     private void savePasteurization(ActionEvent event) {
 
-        String batchId = batchIdField.getText().trim();
-        String temperatureText = temperatureField.getText().trim();
-        String holdTimeText = holdTimeField.getText().trim();
-        String operatorId = operatorIdField.getText().trim();
+        String batchId = batchIdField.getText();
+        String temperatureText = temperatureField.getText();
+        String holdTimeText = holdTimeField.getText();
+        String operatorId = operatorIdField.getText();
 
         if (batchId.isEmpty() || temperatureText.isEmpty()
                 || holdTimeText.isEmpty() || operatorId.isEmpty()) {

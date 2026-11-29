@@ -97,7 +97,7 @@ public class ManagerCreateBatchController {
 
         String tank = tankComboBox.getValue();
         String product = productComboBox.getValue();
-        String quantityText = quantityField.getText().trim();
+        String quantityText = quantityField.getText();
 
         if (tank == null || product == null || quantityText.isEmpty()) {
             statusLabel.setText("Please complete all fields.");

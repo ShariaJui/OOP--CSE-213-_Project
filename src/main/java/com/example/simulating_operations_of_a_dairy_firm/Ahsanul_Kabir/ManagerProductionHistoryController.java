@@ -93,10 +93,10 @@ public class ManagerProductionHistoryController {
     @FXML
     private void saveProduction(ActionEvent event) {
 
-        String batchId = batchIdField.getText().trim();
+        String batchId = batchIdField.getText();
         String product = productComboBox.getValue();
-        String quantityText = quantityField.getText().trim();
-        String remarks = remarksArea.getText().trim();
+        String quantityText = quantityField.getText();
+        String remarks = remarksArea.getText();
 
         if (batchId.isEmpty() || product == null || quantityText.isEmpty()) {
             showMessage("Please enter the batch ID, product and quantity.");

@@ -99,9 +99,9 @@ public class ManagerSanitationController {
     @FXML
     private void saveSanitation(ActionEvent event) {
 
-        String area = areaField.getText().trim();
+        String area = areaField.getText();
         String method = methodComboBox.getValue();
-        String employeeId = employeeIdField.getText().trim();
+        String employeeId = employeeIdField.getText();
         String result = resultComboBox.getValue();
 
         if (area.isEmpty()

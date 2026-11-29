@@ -15,8 +15,8 @@ public class HelloApplication extends Application {
         DataManager.loadAllData();
 
         FXMLLoader loader = new FXMLLoader(
-                getClass().getResource(
-                        "/com/example/simulating_operations_of_a_dairy_firm/Ahsanul_Kabir/views/role-selection.fxml"
+                HelloApplication.class.getResource(
+                        "/com/example/simulating_operations_of_a_dairy_firm/Ahsanul_Kabir/views/sign-in.fxml"
                 )
         );
 

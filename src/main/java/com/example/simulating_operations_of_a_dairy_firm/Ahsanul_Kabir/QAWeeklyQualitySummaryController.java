@@ -138,13 +138,13 @@ public class QAWeeklyQualitySummaryController {
     @FXML
     private void saveWeeklySummary(ActionEvent event) {
 
-        String week = weekField.getText().trim();
-        String remarks = remarksArea.getText().trim();
+        String week = weekField.getText();
+        String remarks = remarksArea.getText();
 
         if (week.isEmpty()
-                || totalBatchesField.getText().trim().isEmpty()
-                || passedBatchesField.getText().trim().isEmpty()
-                || failedBatchesField.getText().trim().isEmpty()) {
+                || totalBatchesField.getText().isEmpty()
+                || passedBatchesField.getText().isEmpty()
+                || failedBatchesField.getText().isEmpty()) {
 
             showMessage("Please complete all required fields.");
             return;

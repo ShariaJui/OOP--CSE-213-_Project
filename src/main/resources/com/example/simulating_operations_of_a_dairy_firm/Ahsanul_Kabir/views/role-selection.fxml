@@ -1,36 +1,21 @@
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?xml version="1.0" encoding="UTF-8"?>
 
-<AnchorPane prefHeight="750.0" prefWidth="1100.0"
-            style="-fx-background-color: #f0f7f4;"
-            xmlns="http://javafx.com/javafx/21"
-            xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.RoleSelectionController">
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
 
-    <VBox alignment="CENTER"
-          spacing="25"
-          AnchorPane.topAnchor="50"
-          AnchorPane.bottomAnchor="50"
-          AnchorPane.leftAnchor="50"
-          AnchorPane.rightAnchor="50">
+<AnchorPane prefHeight="750.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.RoleSelectionController">
 
-        <Label text="DAIRY FIRM OPERATIONS MANAGEMENT SYSTEM"
-               style="-fx-font-size: 27px; -fx-font-weight: bold; -fx-text-fill: #185c40;"/>
+    <VBox alignment="CENTER" spacing="25" AnchorPane.bottomAnchor="50" AnchorPane.leftAnchor="50" AnchorPane.rightAnchor="50" AnchorPane.topAnchor="50">
 
-        <Label text="Select Your Role"
-               style="-fx-font-size: 20px; -fx-text-fill: #263b35;"/>
+        <Label style="-fx-font-size: 25;" text="DAIRY FIRM OPERATIONS MANAGEMENT SYSTEM" />
 
-        <Button text="Processing Plant Manager"
-                onAction="#openManagerDashboard"
-                prefWidth="320"
-                prefHeight="55"
-                style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold; -fx-background-radius: 8;"/>
+        <Label style="-fx-font-size: 20px;" text="Select Your Role" />
 
-        <Button text="QA Inspector"
-                onAction="#openQADashboard"
-                prefWidth="320"
-                prefHeight="55"
-                style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 16px; -fx-font-weight: bold; -fx-background-radius: 8;"/>
+        <Button onAction="#openManagerDashboard" prefHeight="55" prefWidth="320" style="-fx-font-size: 16px;" text="Processing Plant Manager" />
+
+        <Button onAction="#openQADashboard" prefHeight="55" prefWidth="320" style="-fx-font-size: 16px;" text="QA Inspector" />
 
     </VBox>
 

@@ -1,85 +1,40 @@
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?xml version="1.0" encoding="UTF-8"?>
 
-<AnchorPane prefHeight="750.0" prefWidth="1100.0"
-            style="-fx-background-color: #f0f7f4;"
-            xmlns="http://javafx.com/javafx/21"
-            xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.ProcessingPlantManagerController">
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.TilePane?>
+<?import javafx.scene.layout.VBox?>
 
-    <VBox alignment="CENTER"
-          spacing="18"
-          AnchorPane.topAnchor="25"
-          AnchorPane.bottomAnchor="25"
-          AnchorPane.leftAnchor="40"
-          AnchorPane.rightAnchor="40">
+<AnchorPane prefHeight="750.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.ProcessingPlantManagerController">
 
-        <Label text="PROCESSING PLANT MANAGER"
-               style="-fx-font-size: 27px; -fx-font-weight: bold; -fx-text-fill: #185c40;"/>
+    <VBox alignment="CENTER" spacing="18" AnchorPane.bottomAnchor="25" AnchorPane.leftAnchor="40" AnchorPane.rightAnchor="40" AnchorPane.topAnchor="25">
 
-        <Label text="Select an operation"
-               style="-fx-font-size: 17px; -fx-text-fill: #263b35;"/>
+        <Label style="-fx-font-size: 27px;" text="PROCESSING PLANT MANAGER" />
 
-        <TilePane alignment="CENTER"
-                  hgap="20"
-                  vgap="18"
-                  prefColumns="2">
+        <Label style="-fx-font-size: 17px;" text="Select an operation" />
 
-            <Button text="Create Processing Batch"
-                    onAction="#openCreateBatch"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+        <TilePane alignment="CENTER" hgap="20" prefColumns="2" vgap="18">
 
-            <Button text="Log Pasteurization Parameters"
-                    onAction="#openPasteurization"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <Button onAction="#openCreateBatch" prefHeight="65" prefWidth="300" text="Create Processing Batch" />
 
-            <Button text="Record Quality Approval"
-                    onAction="#openQualityApproval"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <Button onAction="#openPasteurization" prefHeight="65" prefWidth="300" text="Log Pasteurization Parameters" />
 
-            <Button text="Assign Shift Workers"
-                    onAction="#openShiftAssignment"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <Button onAction="#openQualityApproval" prefHeight="65" prefWidth="300" text="Record Quality Approval" />
 
-            <Button text="Log Packaging Entry"
-                    onAction="#openPackaging"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <Button onAction="#openShiftAssignment" prefHeight="65" prefWidth="300" text="Assign Shift Workers" />
 
-            <Button text="Report Machine Breakdown"
-                    onAction="#openBreakdown"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <Button onAction="#openPackaging" prefHeight="65" prefWidth="300" text="Log Packaging Entry" />
 
-            <Button text="View Batch Production History"
-                    onAction="#openProductionHistory"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <Button onAction="#openBreakdown" prefHeight="65" prefWidth="300" text="Report Machine Breakdown" />
 
-            <Button text="Log Chemical Sanitation"
-                    onAction="#openSanitation"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <Button onAction="#openProductionHistory" prefHeight="65" prefWidth="300" text="View Batch Production History" />
+
+            <Button onAction="#openSanitation" prefHeight="65" prefWidth="300" text="Log Chemical Sanitation" />
 
         </TilePane>
 
-        <Button text="Back to Role Selection"
-                onAction="#backToRoleSelection"
-                prefWidth="230"
-                prefHeight="40"
-                style="-fx-background-color: #596b63; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        <Button onAction="#backToRoleSelection" prefHeight="40" prefWidth="230" text="Back to Role Selection" />
 
     </VBox>
 

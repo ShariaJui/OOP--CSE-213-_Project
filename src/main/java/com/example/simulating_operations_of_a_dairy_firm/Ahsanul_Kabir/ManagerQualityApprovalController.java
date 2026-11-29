@@ -74,9 +74,9 @@ public class ManagerQualityApprovalController {
     @FXML
     private void saveApproval(ActionEvent event) {
 
-        String batchId = batchIdField.getText().trim();
+        String batchId = batchIdField.getText();
         String approval = approvalComboBox.getValue();
-        String note = noteArea.getText().trim();
+        String note = noteArea.getText();
 
         if (batchId.isEmpty() || approval == null || note.isEmpty()) {
             statusLabel.setText("Please complete all fields.");
