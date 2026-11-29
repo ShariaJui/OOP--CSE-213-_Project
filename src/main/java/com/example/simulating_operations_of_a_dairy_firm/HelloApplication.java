@@ -14,7 +14,6 @@ public class HelloApplication extends Application {
     @Override
     public void start(Stage stage) throws Exception {
 
-        //DataManager.loadAllData();
 
         FXMLLoader loader = new FXMLLoader(
                 getClass().getResource(
