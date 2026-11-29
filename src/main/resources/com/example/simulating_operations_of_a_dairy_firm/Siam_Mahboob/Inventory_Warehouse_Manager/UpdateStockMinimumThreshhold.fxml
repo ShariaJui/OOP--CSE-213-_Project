@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.Siam_Mahboob.Inventory_Warehouse_Manager.UpdateStockMinimumThreshholdController">
+   <children>
+      <Label layoutX="236.0" layoutY="26.0" text="Update Stock Minimum Threshhold" />
+      <Label fx:id="threshholdId" layoutX="25.0" layoutY="63.0" text="threshholdId" />
+      <Label layoutX="24.0" layoutY="119.0" text="productCode" />
+      <Label layoutX="52.0" layoutY="183.0" text="minStockThreshhold" />
+      <Label layoutX="52.0" layoutY="251.0" text="isLowStockWarning" />
+      <TextField fx:id="threshholdIdTF" layoutX="101.0" layoutY="59.0" />
+      <TextField fx:id="productCodeTF" layoutX="102.0" layoutY="115.0" />
+      <TextField fx:id="minStockThreshholdTF" layoutX="175.0" layoutY="179.0" />
+      <Button layoutX="250.0" layoutY="312.0" mnemonicParsing="false" onAction="#updateButtonOA" text="Update" />
+      <ComboBox fx:id="isLowStockWarningCB" layoutX="167.0" layoutY="247.0" prefWidth="150.0" />
+   </children>
+</AnchorPane>
