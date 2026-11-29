@@ -64,10 +64,8 @@ public class ManagerCreateBatchController {
         // Available dairy products
         productComboBox.setItems(FXCollections.observableArrayList(
                 "Whole Milk",
-                "Skimmed Milk",
                 "Yogurt",
                 "Butter",
-                "Cheese",
                 "Cream"
         ));
 
@@ -128,25 +126,20 @@ public class ManagerCreateBatchController {
                 DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm")
         );
 
-        // Store fields separated by | so they can be read into TableView columns
         String record = batchId + "|" +
                 tank + "|" +
                 product + "|" +
                 quantity + "|" +
                 date;
 
-        // Add record to the ArrayList
         DairyData.batches.add(record);
 
-        // Add record to the CSV data file
         FileStorage.appendRecord("batches.csv", record);
 
-        // Refresh the TableView
         tableData.add(record);
 
         statusLabel.setText("Batch created successfully. Batch ID: " + batchId);
 
-        // Clear the input fields
         tankComboBox.setValue(null);
         productComboBox.setValue(null);
         quantityField.clear();

@@ -60,8 +60,6 @@ public class ManagerSanitationController {
                 FXCollections.observableArrayList(
                         "Hot Water Cleaning",
                         "Chemical Cleaning",
-                        "Steam Cleaning",
-                        "CIP Cleaning",
                         "Manual Washing"
                 )
         );
@@ -69,8 +67,7 @@ public class ManagerSanitationController {
         resultComboBox.setItems(
                 FXCollections.observableArrayList(
                         "Passed",
-                        "Failed",
-                        "Needs Recleaning"
+                        "Failed"
                 )
         );
 

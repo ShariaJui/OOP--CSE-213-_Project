@@ -118,7 +118,6 @@ public class QANonConformanceController {
             return;
         }
 
-        // Protect the pipe-separated record structure.
         issue = cleanField(issue);
         correctiveAction = cleanField(correctiveAction);
 

@@ -108,7 +108,6 @@ public class ManagerBreakdownController {
             return;
         }
 
-        // Keep the pipe character from breaking the CSV-style record format.
         description = description.replace("|", "/")
                 .replace("\n", " ");
 

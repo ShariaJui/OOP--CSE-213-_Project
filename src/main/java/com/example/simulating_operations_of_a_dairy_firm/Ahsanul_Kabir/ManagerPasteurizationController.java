@@ -89,7 +89,6 @@ public class ManagerPasteurizationController {
             return;
         }
 
-        // Check that the batch exists
         boolean batchExists = false;
 
         for (String batch : DairyData.batches) {

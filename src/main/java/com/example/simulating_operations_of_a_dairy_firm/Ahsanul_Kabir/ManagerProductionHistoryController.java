@@ -132,7 +132,6 @@ public class ManagerProductionHistoryController {
             return;
         }
 
-        // Do not allow the pipe character to break the stored record.
         remarks = remarks.replace("|", "/")
                 .replace("\n", " ");
 

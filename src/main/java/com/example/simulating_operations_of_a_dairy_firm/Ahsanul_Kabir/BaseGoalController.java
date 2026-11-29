@@ -42,7 +42,6 @@ public class BaseGoalController {
 
     @FXML
     public void backToDashboard(javafx.event.ActionEvent event) {
-        // Override this method in a specific goal controller
-        // when it needs to return to a particular dashboard.
+
     }
 }

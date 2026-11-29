@@ -5,8 +5,6 @@ import java.util.ArrayList;
 
 public class DairyData {
 
-    // Processing Plant Manager records
-
     public static ArrayList<String> batches = new ArrayList<>();
     public static ArrayList<String> pasteurizationRecords = new ArrayList<>();
     public static ArrayList<String> qualityApprovals = new ArrayList<>();
@@ -15,8 +13,6 @@ public class DairyData {
     public static ArrayList<String> machineBreakdowns = new ArrayList<>();
     public static ArrayList<String> productionHistory = new ArrayList<>();
     public static ArrayList<String> sanitationRecords = new ArrayList<>();
-
-    // QA Inspector records
 
     public static ArrayList<String> chemicalAnalyses = new ArrayList<>();
     public static ArrayList<String> microbiologyTests = new ArrayList<>();

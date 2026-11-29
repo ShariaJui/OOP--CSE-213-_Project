@@ -67,8 +67,7 @@ public class QAHygieneTicketController {
                 FXCollections.observableArrayList(
                         "Low",
                         "Medium",
-                        "High",
-                        "Critical"
+                        "High"
                 )
         );
 
@@ -76,7 +75,6 @@ public class QAHygieneTicketController {
                 FXCollections.observableArrayList(
                         "Open",
                         "In Progress",
-                        "Resolved",
                         "Closed"
                 )
         );
