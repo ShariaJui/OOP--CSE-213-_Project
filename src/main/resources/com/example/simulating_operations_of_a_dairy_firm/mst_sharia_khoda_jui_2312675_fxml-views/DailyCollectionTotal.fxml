@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="456.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.milk_collection_officer.DailyCollectionTotalController">
+   <children>
+      <Label layoutX="142.0" layoutY="30.0" text="View Total Daily Collection &amp; Summary">
+         <font>
+            <Font name="System Bold" size="17.0" />
+         </font>
+      </Label>
+      <Label layoutX="165.0" layoutY="92.0" text="Select Date :" />
+      <DatePicker fx:id="summaryDateDP" layoutX="242.0" layoutY="88.0" />
+      <Button layoutX="241.0" layoutY="135.0" mnemonicParsing="false" onAction="#generateCollectionSummaryOA" text="Generate Summary" />
+      <VBox layoutX="157.0" layoutY="214.0" prefHeight="159.0" prefWidth="283.0">
+         <children>
+            <Label fx:id="totalCollectedMilkLitersLabel" prefHeight="54.0" prefWidth="283.0" text="Total Collected Milk : 0.0 Liters" />
+            <Label fx:id="avgFatPercentageLabel" prefHeight="56.0" prefWidth="283.0" text="Average Fat Percentage : 0.0%" />
+            <Label fx:id="avgPhLabel" prefHeight="53.0" prefWidth="283.0" text="Average pH Level : 0.0" />
+         </children>
+      </VBox>
+      <Button layoutX="240.0" layoutY="400.0" mnemonicParsing="false" onAction="#backToDashboardOnAction" text="Back To Dashboard" />
+   </children>
+</AnchorPane>
