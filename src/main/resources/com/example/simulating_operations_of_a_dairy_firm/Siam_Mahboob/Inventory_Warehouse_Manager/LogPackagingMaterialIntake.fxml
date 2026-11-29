@@ -1,14 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="CONTROLLER_NAME"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.Siam_Mahboob.Inventory_Warehouse_Manager.LogPackagingMaterialIntakeController">
+   <children>
+      <Label layoutX="218.0" layoutY="14.0" prefHeight="18.0" prefWidth="184.0" text="Log Packaging Material Intake" />
+      <Label layoutX="67.0" layoutY="59.0" text="intakeId" />
+      <Label layoutX="67.0" layoutY="121.0" text="filmQty" />
+      <Label layoutX="53.0" layoutY="173.0" text="cartonQty" />
+      <Label layoutX="70.0" layoutY="219.0" text="bottleQty" />
+      <Label layoutX="46.0" layoutY="270.0" text="rawMaterialStockLevel" />
+      <TextField fx:id="filmQtyTF" layoutX="143.0" layoutY="117.0" />
+      <TextField fx:id="intakeIdTF" layoutX="144.0" layoutY="55.0" />
+      <TextField fx:id="cartonQtyTF" layoutX="132.0" layoutY="169.0" />
+      <TextField fx:id="bottleQtyTF" layoutX="151.0" layoutY="224.0" />
+      <TextField fx:id="rawMaterialStockLevelTF" layoutX="187.0" layoutY="266.0" />
+      <Button layoutX="207.0" layoutY="315.0" mnemonicParsing="false" onAction="#logPackagingMaterialIntakeOA" text="log Packaging Material Intake" />
+   </children>
 </AnchorPane>

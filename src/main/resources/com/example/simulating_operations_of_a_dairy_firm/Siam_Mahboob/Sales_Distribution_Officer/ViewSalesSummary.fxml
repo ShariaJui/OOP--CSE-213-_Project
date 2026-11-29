@@ -8,7 +8,7 @@
 
 <AnchorPane xmlns="http://javafx.com/javafx"
             xmlns:fx="http://javafx.com/fxml"
-            fx:controller="CONTROLLER_NAME"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Siam_Mahboob.Sales_Distribution_Officer.ViewSalesSummaryController"
             prefHeight="400.0" prefWidth="600.0">
 
 </AnchorPane>
