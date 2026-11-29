@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.UpdateDeactivateEmployeeController"
+            prefHeight="700.0" prefWidth="700.0">
+
+    <children>
+
+        <Label text="Update / Deactivate Employee Profile"
+               layoutX="130.0" layoutY="30.0"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <!-- Search Employee -->
+
+        <Label text="Employee ID:"
+               layoutX="60.0" layoutY="100.0"/>
+
+        <TextField fx:id="searchField"
+                   layoutX="230.0" layoutY="95.0"
+                   prefWidth="280.0"
+                   promptText="Enter Employee ID"/>
+
+        <Button text="Search Employee"
+                layoutX="230.0" layoutY="135.0"
+                prefWidth="140.0"
+                onAction="#searchEmployeeUD"/>
+
+        <Separator layoutX="60.0" layoutY="190.0"
+                   prefWidth="580.0"/>
+
+        <!-- Employee Information -->
+
+        <Label text="Employee Name:"
+               layoutX="60.0" layoutY="225.0"/>
+
+        <TextField fx:id="nameField"
+                   layoutX="230.0" layoutY="220.0"
+                   prefWidth="280.0"
+                   promptText="Enter Employee Name"/>
+
+        <Label text="Designation:"
+               layoutX="60.0" layoutY="275.0"/>
+
+        <TextField fx:id="designationField"
+                   layoutX="230.0" layoutY="270.0"
+                   prefWidth="280.0"
+                   promptText="Enter Designation"/>
+
+        <Label text="Department:"
+               layoutX="60.0" layoutY="325.0"/>
+
+        <TextField fx:id="departmentField"
+                   layoutX="230.0" layoutY="320.0"
+                   prefWidth="280.0"
+                   promptText="Enter Department"/>
+
+        <Label text="Contact Number:"
+               layoutX="60.0" layoutY="375.0"/>
+
+        <TextField fx:id="contactField"
+                   layoutX="230.0" layoutY="370.0"
+                   prefWidth="280.0"
+                   promptText="Enter Contact Number"/>
+
+        <Label text="Email Address:"
+               layoutX="60.0" layoutY="425.0"/>
+
+        <TextField fx:id="emailField"
+                   layoutX="230.0" layoutY="420.0"
+                   prefWidth="280.0"
+                   promptText="Enter Email Address"/>
+
+        <Label text="Address:"
+               layoutX="60.0" layoutY="475.0"/>
+
+        <TextArea fx:id="addressArea"
+                  layoutX="230.0" layoutY="465.0"
+                  prefWidth="280.0"
+                  prefHeight="65.0"
+                  promptText="Enter Employee Address"
+                  wrapText="true"/>
+
+        <Label text="Employment Status:"
+               layoutX="60.0" layoutY="555.0"/>
+
+        <ComboBox fx:id="statusComboBox"
+                  layoutX="230.0" layoutY="550.0"
+                  prefWidth="280.0"
+                  promptText="Select Status"/>
+
+        <!-- Action Buttons -->
+
+        <Button text="Update Profile"
+                layoutX="70.0" layoutY="605.0"
+                prefWidth="150.0"
+                onAction="#updateEmployeeUD"/>
+
+        <Button text="Deactivate Employee"
+                layoutX="245.0" layoutY="605.0"
+                prefWidth="180.0"
+                onAction="#deactivateEmployeeUD"/>
+
+        <Button text="Clear"
+                layoutX="450.0" layoutY="605.0"
+                prefWidth="100.0"
+                onAction="#clearFieldsUD"/>
+
+        <!-- Message -->
+
+        <Label fx:id="messageLabel"
+               layoutX="60.0" layoutY="655.0"
+               prefWidth="580.0"
+               wrapText="true"/>
+
+    </children>
+
+</AnchorPane>

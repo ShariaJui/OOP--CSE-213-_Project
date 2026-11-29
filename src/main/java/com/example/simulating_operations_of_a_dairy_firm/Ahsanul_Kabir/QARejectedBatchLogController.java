@@ -81,10 +81,10 @@ public class QARejectedBatchLogController {
     @FXML
     private void saveRejectedBatch(ActionEvent event) {
 
-        String batchId = batchIdField.getText().trim();
-        String reason = rejectionReasonArea.getText().trim();
-        String quantityText = rejectedQuantityField.getText().trim();
-        String inspectorId = inspectorIdField.getText().trim();
+        String batchId = batchIdField.getText();
+        String reason = rejectionReasonArea.getText();
+        String quantityText = rejectedQuantityField.getText();
+        String inspectorId = inspectorIdField.getText();
 
         if (batchId.isEmpty()
                 || reason.isEmpty()

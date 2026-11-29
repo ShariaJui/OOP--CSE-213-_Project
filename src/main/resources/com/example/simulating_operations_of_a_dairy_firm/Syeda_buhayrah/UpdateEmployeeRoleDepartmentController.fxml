@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah.UpdateEmployeeRoleDepartmentController"
+            prefHeight="650.0" prefWidth="700.0">
+
+    <children>
+
+        <Label text="Update Employee Role &amp; Department"
+               layoutX="140.0" layoutY="30.0"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <!-- Search Employee Section -->
+
+        <Label text="Employee ID:"
+               layoutX="60.0" layoutY="100.0"/>
+
+        <TextField fx:id="employeeIdField"
+                   layoutX="230.0" layoutY="95.0"
+                   prefWidth="280.0"
+                   promptText="Enter Employee ID (e.g. EMP-101)"/>
+
+        <Button text="Search Employee"
+                layoutX="230.0" layoutY="135.0"
+                prefWidth="140.0"
+                onAction="#searchEmployeeOA"/>
+
+        <Separator layoutX="60.0" layoutY="190.0"
+                   prefWidth="580.0"/>
+
+        <!-- Employee Information & Update Fields -->
+
+        <Label text="Employee Name:"
+               layoutX="60.0" layoutY="225.0"/>
+
+        <TextField fx:id="employeeNameField"
+                   layoutX="230.0" layoutY="220.0"
+                   prefWidth="280.0"
+                   editable="false"/>
+
+        <Label text="Current Department:"
+               layoutX="60.0" layoutY="275.0"/>
+
+        <TextField fx:id="currentDepartmentField"
+                   layoutX="230.0" layoutY="270.0"
+                   prefWidth="280.0"
+                   editable="false"/>
+
+        <Label text="New Department:"
+               layoutX="60.0" layoutY="325.0"/>
+
+        <ComboBox fx:id="departmentComboBox"
+                  layoutX="230.0" layoutY="320.0"
+                  prefWidth="280.0"
+                  promptText="Select New Department"/>
+
+        <Label text="Current Role:"
+               layoutX="60.0" layoutY="375.0"/>
+
+        <TextField fx:id="currentRoleField"
+                   layoutX="230.0" layoutY="370.0"
+                   prefWidth="280.0"
+                   editable="false"/>
+
+        <Label text="New Role:"
+               layoutX="60.0" layoutY="425.0"/>
+
+        <TextField fx:id="newRoleField"
+                   layoutX="230.0" layoutY="420.0"
+                   prefWidth="280.0"
+                   promptText="Enter New Job Title"/>
+
+        <Label text="Current Shift:"
+               layoutX="60.0" layoutY="475.0"/>
+
+        <TextField fx:id="currentShiftField"
+                   layoutX="230.0" layoutY="470.0"
+                   prefWidth="280.0"
+                   editable="false"/>
+
+        <Label text="New Shift:"
+               layoutX="60.0" layoutY="525.0"/>
+
+        <ComboBox fx:id="shiftComboBox"
+                  layoutX="230.0" layoutY="520.0"
+                  prefWidth="280.0"
+                  promptText="Select New Shift"/>
+
+        <!-- Action Button -->
+
+        <Button text="Update Employee"
+                layoutX="230.0" layoutY="570.0"
+                prefWidth="180.0"
+                onAction="#updateEmployeeOA"/>
+
+        <!-- Status Message -->
+
+        <Label fx:id="messageLabel"
+               layoutX="60.0" layoutY="615.0"
+               prefWidth="580.0"
+               wrapText="true"/>
+
+    </children>
+
+</AnchorPane>

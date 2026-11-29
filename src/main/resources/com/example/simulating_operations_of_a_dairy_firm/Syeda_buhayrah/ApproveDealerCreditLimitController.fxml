@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah.ApproveDealerCreditLimitController"
+            prefHeight="550.0" prefWidth="650.0">
+
+    <children>
+
+        <Label text="Approve Dealer Credit Limit"
+               layoutX="155.0" layoutY="30.0"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <Label text="Dealer ID:"
+               layoutX="60.0" layoutY="115.0"/>
+
+        <ComboBox fx:id="dealerIdComboBox"
+                  layoutX="230.0" layoutY="110.0"
+                  prefWidth="330.0"
+                  promptText="Select Dealer ID"/>
+
+        <Button text="Load Dealer"
+                layoutX="230.0" layoutY="155.0"
+                prefWidth="120.0"
+                onAction="#loadDealerOA"/>
+
+        <Separator layoutX="60.0" layoutY="205.0"
+                   prefWidth="530.0"/>
+
+        <Label text="Dealer Name:"
+               layoutX="60.0" layoutY="245.0"/>
+
+        <TextField fx:id="dealerNameField"
+                   layoutX="230.0" layoutY="240.0"
+                   prefWidth="330.0"
+                   editable="false"/>
+
+        <Label text="Current Credit Limit (BDT):"
+               layoutX="60.0" layoutY="300.0"/>
+
+        <TextField fx:id="currentCreditLimitField"
+                   layoutX="230.0" layoutY="295.0"
+                   prefWidth="330.0"
+                   editable="false"/>
+
+        <Label text="New Credit Limit (BDT):"
+               layoutX="60.0" layoutY="355.0"/>
+
+        <TextField fx:id="newCreditLimitField"
+                   layoutX="230.0" layoutY="350.0"
+                   prefWidth="330.0"
+                   promptText="Enter maximum credit amount"/>
+
+        <Button text="Approve Credit Limit"
+                layoutX="230.0" layoutY="415.0"
+                prefWidth="180.0"
+                onAction="#approveCreditLimitOA"/>
+
+        <Button text="Clear"
+                layoutX="430.0" layoutY="415.0"
+                prefWidth="100.0"
+                onAction="#clearFieldsOA"/>
+
+        <Label fx:id="messageLabel"
+               layoutX="60.0" layoutY="475.0"
+               prefWidth="530.0"
+               wrapText="true"/>
+
+    </children>
+</AnchorPane>

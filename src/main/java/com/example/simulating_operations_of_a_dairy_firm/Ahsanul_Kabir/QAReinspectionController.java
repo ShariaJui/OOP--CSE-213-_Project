@@ -66,9 +66,8 @@ public class QAReinspectionController {
         resolutionComboBox.setItems(
                 FXCollections.observableArrayList(
                         "Resolved",
-                        "Partially Resolved",
-                        "Not Resolved",
-                        "Requires Further Inspection"
+                        "Not Resolved"
+
                 )
         );
 
@@ -100,11 +99,11 @@ public class QAReinspectionController {
     @FXML
     private void saveReinspection(ActionEvent event) {
 
-        String batchId = batchIdField.getText().trim();
-        String originalIssue = originalIssueArea.getText().trim();
-        String findings = findingsArea.getText().trim();
+        String batchId = batchIdField.getText();
+        String originalIssue = originalIssueArea.getText();
+        String findings = findingsArea.getText();
         String resolution = resolutionComboBox.getValue();
-        String inspectorId = inspectorIdField.getText().trim();
+        String inspectorId = inspectorIdField.getText();
 
         if (batchId.isEmpty()
                 || originalIssue.isEmpty()

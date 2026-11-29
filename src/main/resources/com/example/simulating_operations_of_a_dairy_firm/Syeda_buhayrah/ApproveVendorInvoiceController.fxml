@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah.ApproveVendorInvoiceController"
+            prefHeight="650.0" prefWidth="680.0">
+
+    <children>
+
+        <Label text="Approve Vendor Invoice"
+               layoutX="205.0" layoutY="25.0"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <Label text="Invoice ID:"
+               layoutX="55.0" layoutY="85.0"/>
+
+        <ComboBox fx:id="invoiceIdComboBox"
+                  layoutX="235.0" layoutY="80.0"
+                  prefWidth="240.0"
+                  promptText="Select Vendor Invoice ID"/>
+
+        <Button text="Load Invoice"
+                layoutX="490.0" layoutY="80.0"
+                prefWidth="120.0"
+                onAction="#loadInvoiceOA"/>
+
+        <Separator layoutX="55.0" layoutY="125.0"
+                   prefWidth="555.0"/>
+
+        <!-- Vendor & PO Comparison Details -->
+        <Label text="Vendor Name:"
+               layoutX="55.0" layoutY="150.0"/>
+
+        <TextField fx:id="vendorNameField"
+                   layoutX="235.0" layoutY="145.0"
+                   prefWidth="375.0"
+                   editable="false"/>
+
+        <Label text="Expense Category:"
+               layoutX="55.0" layoutY="195.0"/>
+
+        <TextField fx:id="categoryField"
+                   layoutX="235.0" layoutY="190.0"
+                   prefWidth="375.0"
+                   editable="false"/>
+
+        <Label text="Purchase Order ID:"
+               layoutX="55.0" layoutY="240.0"/>
+
+        <TextField fx:id="poIdField"
+                   layoutX="235.0" layoutY="235.0"
+                   prefWidth="375.0"
+                   editable="false"/>
+
+        <Label text="PO Approved Amount (BDT):"
+               layoutX="55.0" layoutY="285.0"/>
+
+        <TextField fx:id="poAmountField"
+                   layoutX="235.0" layoutY="280.0"
+                   prefWidth="375.0"
+                   editable="false"/>
+
+        <Label text="Submitted Bill Amount (BDT):"
+               layoutX="55.0" layoutY="330.0"/>
+
+        <TextField fx:id="billAmountField"
+                   layoutX="235.0" layoutY="325.0"
+                   prefWidth="375.0"
+                   editable="false"/>
+
+        <Label text="Variance / Difference (BDT):"
+               layoutX="55.0" layoutY="375.0"/>
+
+        <TextField fx:id="varianceField"
+                   layoutX="235.0" layoutY="370.0"
+                   prefWidth="375.0"
+                   editable="false"/>
+
+        <Label text="Approval Status:"
+               layoutX="55.0" layoutY="420.0"
+               style="-fx-font-weight: bold;"/>
+
+        <TextField fx:id="statusField"
+                   layoutX="235.0" layoutY="415.0"
+                   prefWidth="375.0"
+                   editable="false"
+                   style="-fx-font-weight: bold;"/>
+
+        <Separator layoutX="55.0" layoutY="465.0"
+                   prefWidth="555.0"/>
+
+        <!-- Action Buttons -->
+        <Button text="Approve for Payment"
+                layoutX="235.0" layoutY="485.0"
+                prefWidth="165.0"
+                onAction="#approveInvoiceOA"/>
+
+        <Button text="Reject Bill"
+                layoutX="410.0" layoutY="485.0"
+                prefWidth="100.0"
+                onAction="#rejectInvoiceOA"/>
+
+        <Button text="Clear"
+                layoutX="520.0" layoutY="485.0"
+                prefWidth="90.0"
+                onAction="#clearFieldsOA"/>
+
+        <Label fx:id="messageLabel"
+               layoutX="55.0" layoutY="545.0"
+               prefWidth="555.0"
+               wrapText="true"/>
+
+    </children>
+</AnchorPane>

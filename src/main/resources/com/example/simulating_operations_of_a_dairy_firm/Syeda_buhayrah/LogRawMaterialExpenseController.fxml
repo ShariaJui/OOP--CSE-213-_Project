@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah.LogRawMaterialExpenseController"
+            prefHeight="700.0" prefWidth="950.0">
+
+    <children>
+
+        <!-- Title -->
+        <Label text="Log Raw Material Expense"
+               layoutX="330.0" layoutY="25.0"
+               style="-fx-font-size: 23px; -fx-font-weight: bold;"/>
+
+        <!-- Search Collection Center -->
+        <Label text="Collection Center ID:"
+               layoutX="60.0" layoutY="95.0"/>
+
+        <TextField fx:id="centerIdField"
+                   layoutX="220.0" layoutY="90.0"
+                   prefWidth="200.0"
+                   promptText="Enter Center ID"/>
+
+        <Button text="Search"
+                layoutX="450.0" layoutY="90.0"
+                prefWidth="110.0"
+                onAction="#searchCollectionRecordsRM"/>
+
+        <!-- Date Selection -->
+        <Label text="Collection Date:"
+               layoutX="600.0" layoutY="95.0"/>
+
+        <DatePicker fx:id="collectionDatePicker"
+                    layoutX="720.0" layoutY="90.0"
+                    prefWidth="180.0"/>
+
+        <Separator layoutX="40.0" layoutY="145.0"
+                   prefWidth="870.0"/>
+
+        <!-- Collection Records -->
+        <Label text="Daily Milk Collection Records"
+               layoutX="50.0" layoutY="170.0"
+               style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+        <TableView fx:id="collectionTable"
+                   layoutX="40.0" layoutY="205.0"
+                   prefWidth="870.0"
+                   prefHeight="230.0">
+
+            <columns>
+
+                <TableColumn fx:id="recordIdColumn"
+                             text="Record ID"
+                             prefWidth="85.0"/>
+
+                <TableColumn fx:id="centerColumn"
+                             text="Center ID"
+                             prefWidth="90.0"/>
+
+                <TableColumn fx:id="supplierColumn"
+                             text="Supplier Name"
+                             prefWidth="145.0"/>
+
+                <TableColumn fx:id="quantityColumn"
+                             text="Milk (Litres)"
+                             prefWidth="105.0"/>
+
+                <TableColumn fx:id="qualityColumn"
+                             text="Quality Grade"
+                             prefWidth="110.0"/>
+
+                <TableColumn fx:id="rateColumn"
+                             text="Rate/Litre"
+                             prefWidth="105.0"/>
+
+                <TableColumn fx:id="expenseColumn"
+                             text="Total Expense"
+                             prefWidth="115.0"/>
+
+                <TableColumn fx:id="statusColumn"
+                             text="Status"
+                             prefWidth="105.0"/>
+
+            </columns>
+
+        </TableView>
+
+        <Separator layoutX="40.0" layoutY="455.0"
+                   prefWidth="870.0"/>
+
+        <!-- Expense Details -->
+        <Label text="Supplier Expense Details"
+               layoutX="50.0" layoutY="475.0"
+               style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+        <Label text="Supplier Name:"
+               layoutX="60.0" layoutY="525.0"/>
+
+        <TextField fx:id="supplierNameField"
+                   layoutX="200.0" layoutY="520.0"
+                   prefWidth="220.0"
+                   editable="false"/>
+
+        <Label text="Milk Quality Grade:"
+               layoutX="480.0" layoutY="525.0"/>
+
+        <TextField fx:id="qualityGradeField"
+                   layoutX="650.0" layoutY="520.0"
+                   prefWidth="220.0"
+                   editable="false"/>
+
+        <Label text="Milk Quantity:"
+               layoutX="60.0" layoutY="570.0"/>
+
+        <TextField fx:id="milkQuantityField"
+                   layoutX="200.0" layoutY="565.0"
+                   prefWidth="220.0"
+                   editable="false"/>
+
+        <Label text="Payout Rate:"
+               layoutX="480.0" layoutY="570.0"/>
+
+        <TextField fx:id="payoutRateField"
+                   layoutX="650.0" layoutY="565.0"
+                   prefWidth="220.0"
+                   editable="false"/>
+
+        <Label text="Total Expense:"
+               layoutX="60.0" layoutY="615.0"/>
+
+        <TextField fx:id="totalExpenseField"
+                   layoutX="200.0" layoutY="610.0"
+                   prefWidth="220.0"
+                   editable="false"/>
+
+        <!-- Approve -->
+        <Button text="Approve Expense"
+                layoutX="480.0" layoutY="610.0"
+                prefWidth="140.0"
+                onAction="#approveExpenseRM"/>
+
+        <!-- Reject -->
+        <Button text="Reject Expense"
+                layoutX="640.0" layoutY="610.0"
+                prefWidth="130.0"
+                onAction="#rejectExpenseRM"/>
+
+        <!-- Clear -->
+        <Button text="Clear"
+                layoutX="790.0" layoutY="610.0"
+                prefWidth="100.0"
+                onAction="#clearFieldsRM"/>
+
+        <!-- Message -->
+        <Label fx:id="messageLabel"
+               layoutX="50.0" layoutY="670.0"
+               prefWidth="850.0"
+               wrapText="true"/>
+
+    </children>
+
+</AnchorPane>

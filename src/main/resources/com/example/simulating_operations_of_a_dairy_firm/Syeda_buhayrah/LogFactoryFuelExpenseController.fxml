@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah.LogFactoryFuelExpenseController"
+            prefHeight="660.0" prefWidth="720.0">
+
+    <children>
+
+        <Label text="Log Factory Fuel Expense"
+               layoutX="225.0" layoutY="20.0"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <Label text="Date:"
+               layoutX="55.0" layoutY="75.0"/>
+
+        <DatePicker fx:id="expenseDatePicker"
+                    layoutX="220.0" layoutY="70.0"
+                    prefWidth="180.0"
+                    promptText="Select Date"/>
+
+        <Label text="Equipment / Vehicle:"
+               layoutX="55.0" layoutY="115.0"/>
+
+        <ComboBox fx:id="equipmentTypeComboBox"
+                  layoutX="220.0" layoutY="110.0"
+                  prefWidth="210.0"
+                  promptText="Select Equipment / Vehicle"/>
+
+        <ComboBox fx:id="unitIdComboBox"
+                  layoutX="445.0" layoutY="110.0"
+                  prefWidth="215.0"
+                  promptText="Select Unit / Vehicle ID"/>
+
+        <Label text="Fuel Type:"
+               layoutX="55.0" layoutY="155.0"/>
+
+        <ComboBox fx:id="fuelTypeComboBox"
+                  layoutX="220.0" layoutY="150.0"
+                  prefWidth="440.0"
+                  promptText="Select Fuel Type (Diesel / Gas)"/>
+
+        <Label text="Consumption (Liters / m³):"
+               layoutX="55.0" layoutY="195.0"/>
+
+        <TextField fx:id="consumptionField"
+                   layoutX="220.0" layoutY="190.0"
+                   prefWidth="180.0"
+                   promptText="Enter quantity"/>
+
+        <Label text="Unit Price (BDT):"
+               layoutX="415.0" layoutY="195.0"/>
+
+        <TextField fx:id="unitPriceField"
+                   layoutX="520.0" layoutY="190.0"
+                   prefWidth="140.0"
+                   promptText="Rate per unit"/>
+
+        <Label text="Total Fuel Cost (BDT):"
+               layoutX="55.0" layoutY="235.0"
+               style="-fx-font-weight: bold;"/>
+
+        <TextField fx:id="totalCostField"
+                   layoutX="220.0" layoutY="230.0"
+                   prefWidth="270.0"
+                   editable="false"
+                   style="-fx-font-weight: bold;"/>
+
+        <Button text="Calculate Cost"
+                layoutX="505.0" layoutY="230.0"
+                prefWidth="155.0"
+                onAction="#calculateFuelCostOA"/>
+
+        <Button text="Log Fuel Expense"
+                layoutX="220.0" layoutY="275.0"
+                prefWidth="180.0"
+                onAction="#logFuelExpenseOA"/>
+
+        <Button text="Clear"
+                layoutX="415.0" layoutY="275.0"
+                prefWidth="100.0"
+                onAction="#clearFieldsOA"/>
+
+        <Separator layoutX="55.0" layoutY="320.0"
+                   prefWidth="605.0"/>
+
+        <Label text="Logged Fuel Expenses"
+               layoutX="55.0" layoutY="335.0"
+               style="-fx-font-weight: bold;"/>
+
+        <TableView fx:id="fuelExpenseTableView"
+                   layoutX="55.0" layoutY="360.0"
+                   prefHeight="220.0" prefWidth="605.0">
+            <columns>
+                <TableColumn fx:id="expenseIdColumn" prefWidth="80.0" text="Exp ID"/>
+                <TableColumn fx:id="dateColumn" prefWidth="90.0" text="Date"/>
+                <TableColumn fx:id="unitIdColumn" prefWidth="125.0" text="Unit / Vehicle"/>
+                <TableColumn fx:id="fuelTypeColumn" prefWidth="80.0" text="Fuel"/>
+                <TableColumn fx:id="quantityColumn" prefWidth="105.0" text="Quantity"/>
+                <TableColumn fx:id="totalCostColumn" prefWidth="125.0" text="Total (BDT)"/>
+            </columns>
+        </TableView>
+
+        <Label fx:id="messageLabel"
+               layoutX="55.0" layoutY="595.0"
+               prefWidth="605.0"
+               wrapText="true"/>
+
+    </children>
+</AnchorPane>

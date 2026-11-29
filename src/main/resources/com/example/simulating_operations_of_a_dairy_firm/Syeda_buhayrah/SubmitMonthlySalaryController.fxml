@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah.SubmitMonthlySalaryController"
+            prefHeight="700.0" prefWidth="750.0">
+
+    <children>
+
+        <Label text="Submit Monthly Salary Record"
+               layoutX="190.0" layoutY="30.0"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <!-- Employee ID -->
+
+        <Label text="Employee ID:"
+               layoutX="60.0" layoutY="100.0"/>
+
+        <ComboBox fx:id="employeeIdComboBox"
+                  layoutX="250.0" layoutY="95.0"
+                  prefWidth="300.0"
+                  promptText="Select Employee ID"/>
+
+        <Button text="Load Employee"
+                layoutX="250.0" layoutY="135.0"
+                prefWidth="130.0"
+                onAction="#loadEmployeeSM"/>
+
+        <Separator layoutX="60.0" layoutY="190.0"
+                   prefWidth="630.0"/>
+
+        <!-- Employee Information -->
+
+        <Label text="Employee Name:"
+               layoutX="60.0" layoutY="225.0"/>
+
+        <TextField fx:id="employeeNameField"
+                   layoutX="250.0" layoutY="220.0"
+                   prefWidth="300.0"
+                   editable="false"/>
+
+        <Label text="Department:"
+               layoutX="60.0" layoutY="275.0"/>
+
+        <TextField fx:id="departmentField"
+                   layoutX="250.0" layoutY="270.0"
+                   prefWidth="300.0"
+                   editable="false"/>
+
+        <!-- Salary Information -->
+
+        <Label text="Base Salary (BDT):"
+               layoutX="60.0" layoutY="325.0"/>
+
+        <TextField fx:id="baseSalaryField"
+                   layoutX="250.0" layoutY="320.0"
+                   prefWidth="300.0"
+                   promptText="Enter Base Salary"/>
+
+        <Label text="Overtime Hours:"
+               layoutX="60.0" layoutY="375.0"/>
+
+        <TextField fx:id="overtimeHoursField"
+                   layoutX="250.0" layoutY="370.0"
+                   prefWidth="300.0"
+                   promptText="Enter Overtime Hours"/>
+
+        <Label text="Overtime Rate (BDT):"
+               layoutX="60.0" layoutY="425.0"/>
+
+        <TextField fx:id="overtimeRateField"
+                   layoutX="250.0" layoutY="420.0"
+                   prefWidth="300.0"
+                   promptText="Enter Rate Per Hour"/>
+
+        <Label text="Deductions (BDT):"
+               layoutX="60.0" layoutY="475.0"/>
+
+        <TextField fx:id="deductionField"
+                   layoutX="250.0" layoutY="470.0"
+                   prefWidth="300.0"
+                   promptText="Enter Total Deductions"/>
+
+        <Button text="Calculate Salary"
+                layoutX="250.0" layoutY="520.0"
+                prefWidth="150.0"
+                onAction="#calculateSalarySM"/>
+
+        <!-- Salary Result -->
+
+        <Label text="Total Monthly Salary (BDT):"
+               layoutX="60.0" layoutY="575.0"/>
+
+        <TextField fx:id="totalSalaryField"
+                   layoutX="250.0" layoutY="570.0"
+                   prefWidth="300.0"
+                   editable="false"/>
+
+        <Label text="Approval Status:"
+               layoutX="60.0" layoutY="625.0"/>
+
+        <ComboBox fx:id="approvalStatusComboBox"
+                  layoutX="250.0" layoutY="620.0"
+                  prefWidth="300.0"
+                  promptText="Approval Status"
+                  editable="false"/>
+
+        <!-- Buttons -->
+
+        <Button text="Submit Salary"
+                layoutX="100.0" layoutY="665.0"
+                prefWidth="150.0"
+                onAction="#submitSalarySM"/>
+
+        <Button text="Clear"
+                layoutX="300.0" layoutY="665.0"
+                prefWidth="100.0"
+                onAction="#clearFieldsSM"/>
+
+        <!-- Message -->
+
+        <Label fx:id="messageLabel"
+               layoutX="60.0" layoutY="695.0"
+               prefWidth="630.0"
+               wrapText="true"/>
+
+    </children>
+
+</AnchorPane>

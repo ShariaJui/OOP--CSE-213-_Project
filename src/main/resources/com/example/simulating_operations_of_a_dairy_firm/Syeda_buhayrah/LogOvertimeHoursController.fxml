@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah.LogOvertimeHoursController"
+            prefHeight="650.0" prefWidth="700.0">
+
+    <children>
+
+        <Label text="Log Employee Overtime Hours"
+               layoutX="175.0" layoutY="30.0"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <!-- Employee ID -->
+
+        <Label text="Employee ID:"
+               layoutX="60.0" layoutY="100.0"/>
+
+        <ComboBox fx:id="employeeIdComboBox"
+                  layoutX="230.0" layoutY="95.0"
+                  prefWidth="280.0"
+                  promptText="Select Employee ID"/>
+
+        <Button text="Load Employee"
+                layoutX="230.0" layoutY="135.0"
+                prefWidth="130.0"
+                onAction="#loadEmployeeOT"/>
+
+        <Separator layoutX="60.0" layoutY="190.0"
+                   prefWidth="580.0"/>
+
+        <!-- Employee Information -->
+
+        <Label text="Employee Name:"
+               layoutX="60.0" layoutY="225.0"/>
+
+        <TextField fx:id="employeeNameField"
+                   layoutX="230.0" layoutY="220.0"
+                   prefWidth="280.0"
+                   editable="false"/>
+
+        <Label text="Department:"
+               layoutX="60.0" layoutY="275.0"/>
+
+        <TextField fx:id="departmentField"
+                   layoutX="230.0" layoutY="270.0"
+                   prefWidth="280.0"
+                   editable="false"/>
+
+        <!-- Overtime Information -->
+
+        <Label text="Overtime Date:"
+               layoutX="60.0" layoutY="325.0"/>
+
+        <DatePicker fx:id="overtimeDatePicker"
+                    layoutX="230.0" layoutY="320.0"
+                    prefWidth="280.0"
+                    promptText="Select Overtime Date"/>
+
+        <Label text="Overtime Hours:"
+               layoutX="60.0" layoutY="375.0"/>
+
+        <TextField fx:id="overtimeHoursField"
+                   layoutX="230.0" layoutY="370.0"
+                   prefWidth="280.0"
+                   promptText="Enter Extra Working Hours"/>
+
+        <Label text="Hourly Overtime Rate (BDT):"
+               layoutX="60.0" layoutY="425.0"/>
+
+        <TextField fx:id="overtimeRateField"
+                   layoutX="230.0" layoutY="420.0"
+                   prefWidth="280.0"
+                   promptText="Enter Payment Per Hour"/>
+
+        <Button text="Calculate Overtime Payment"
+                layoutX="230.0" layoutY="470.0"
+                prefWidth="210.0"
+                onAction="#calculateOvertimeOT"/>
+
+        <!-- Overtime Payment -->
+
+        <Label text="Total Overtime Payment (BDT):"
+               layoutX="60.0" layoutY="530.0"/>
+
+        <TextField fx:id="overtimePaymentField"
+                   layoutX="280.0" layoutY="525.0"
+                   prefWidth="230.0"
+                   editable="false"/>
+
+        <!-- Action Buttons -->
+
+        <Button text="Save Overtime Record"
+                layoutX="100.0" layoutY="580.0"
+                prefWidth="180.0"
+                onAction="#saveOvertimeOT"/>
+
+        <Button text="Clear"
+                layoutX="350.0" layoutY="580.0"
+                prefWidth="100.0"
+                onAction="#clearFieldsOT"/>
+
+        <!-- Message -->
+
+        <Label fx:id="messageLabel"
+               layoutX="60.0" layoutY="625.0"
+               prefWidth="580.0"
+               wrapText="true"/>
+
+    </children>
+
+</AnchorPane>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah.ViewOutstandingDealersDuesController"
+            prefHeight="650.0" prefWidth="760.0">
+
+    <children>
+
+        <Label text="View Outstanding Dealers Dues"
+               layoutX="225.0" layoutY="25.0"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <Label text="Dealer ID:"
+               layoutX="50.0" layoutY="85.0"/>
+
+        <ComboBox fx:id="dealerIdComboBox"
+                  layoutX="125.0" layoutY="80.0"
+                  prefWidth="160.0"
+                  promptText="Select Dealer"/>
+
+        <Label text="Status:"
+               layoutX="305.0" layoutY="85.0"/>
+
+        <ComboBox fx:id="statusFilterComboBox"
+                  layoutX="360.0" layoutY="80.0"
+                  prefWidth="150.0"
+                  promptText="Select Status"/>
+
+        <Button text="View Dues"
+                layoutX="530.0" layoutY="80.0"
+                prefWidth="100.0"
+                onAction="#viewDuesOA"/>
+
+        <Button text="Clear"
+                layoutX="640.0" layoutY="80.0"
+                prefWidth="70.0"
+                onAction="#clearFieldsOA"/>
+
+        <Separator layoutX="50.0" layoutY="125.0"
+                   prefWidth="660.0"/>
+
+        <!-- Summary Fields -->
+        <Label text="Total Unpaid Dues (BDT):"
+               layoutX="50.0" layoutY="145.0"
+               style="-fx-font-weight: bold;"/>
+
+        <TextField fx:id="totalUnpaidField"
+                   layoutX="225.0" layoutY="140.0"
+                   prefWidth="140.0"
+                   editable="false"
+                   style="-fx-font-weight: bold;"/>
+
+        <Label text="Total Overdue Amount (BDT):"
+               layoutX="385.0" layoutY="145.0"
+               style="-fx-font-weight: bold;"/>
+
+        <TextField fx:id="totalOverdueField"
+                   layoutX="575.0" layoutY="140.0"
+                   prefWidth="135.0"
+                   editable="false"
+                   style="-fx-font-weight: bold;"/>
+
+        <Label text="Overdue Invoices Count:"
+               layoutX="50.0" layoutY="185.0"/>
+
+        <TextField fx:id="overdueCountField"
+                   layoutX="225.0" layoutY="180.0"
+                   prefWidth="140.0"
+                   editable="false"/>
+
+        <Separator layoutX="50.0" layoutY="225.0"
+                   prefWidth="660.0"/>
+
+        <!-- Outstanding Invoices Table -->
+        <TableView fx:id="duesTableView"
+                   layoutX="50.0" layoutY="245.0"
+                   prefHeight="285.0" prefWidth="660.0">
+            <columns>
+                <TableColumn fx:id="invoiceIdColumn" prefWidth="85.0" text="Invoice ID"/>
+                <TableColumn fx:id="dealerNameColumn" prefWidth="140.0" text="Dealer Name"/>
+                <TableColumn fx:id="creditPeriodColumn" prefWidth="95.0" text="Credit (Days)"/>
+                <TableColumn fx:id="dueDateColumn" prefWidth="95.0" text="Due Date"/>
+                <TableColumn fx:id="unpaidAmountColumn" prefWidth="115.0" text="Unpaid (BDT)"/>
+                <TableColumn fx:id="statusColumn" prefWidth="130.0" text="Payment Status"/>
+            </columns>
+        </TableView>
+
+        <Button text="Send Follow-Up Reminder"
+                layoutX="510.0" layoutY="550.0"
+                prefWidth="200.0"
+                onAction="#sendFollowUpOA"/>
+
+        <Label fx:id="messageLabel"
+               layoutX="50.0" layoutY="555.0"
+               prefWidth="445.0"
+               wrapText="true"/>
+
+    </children>
+</AnchorPane>

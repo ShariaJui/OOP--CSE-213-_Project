@@ -98,10 +98,10 @@ public class QAChemicalAnalysisController {
     @FXML
     private void saveChemicalAnalysis(ActionEvent event) {
 
-        String batchId = batchIdField.getText().trim();
-        String fatText = fatField.getText().trim();
-        String proteinText = proteinField.getText().trim();
-        String acidityText = acidityField.getText().trim();
+        String batchId = batchIdField.getText();
+        String fatText = fatField.getText();
+        String proteinText = proteinField.getText();
+        String acidityText = acidityField.getText();
         String result = resultComboBox.getValue();
 
         if (batchId.isEmpty()
