@@ -74,16 +74,15 @@ public class ManagerQualityApprovalController {
     @FXML
     private void saveApproval(ActionEvent event) {
 
-        String batchId = batchIdField.getText().trim();
+        String batchId = batchIdField.getText();
         String approval = approvalComboBox.getValue();
-        String note = noteArea.getText().trim();
+        String note = noteArea.getText();
 
         if (batchId.isEmpty() || approval == null || note.isEmpty()) {
             statusLabel.setText("Please complete all fields.");
             return;
         }
 
-        // Check whether the batch exists
         boolean batchExists = false;
 
         for (String batch : DairyData.batches) {
@@ -101,7 +100,6 @@ public class ManagerQualityApprovalController {
             return;
         }
 
-        // Replace pipe characters to protect the record format
         note = note.replace("|", "/");
 
         String date = java.time.LocalDateTime.now()
@@ -112,13 +110,10 @@ public class ManagerQualityApprovalController {
                 note + "|" +
                 date;
 
-        // Save in ArrayList
         DairyData.qualityApprovals.add(record);
 
-        // Save in CSV file
         FileStorage.appendRecord("quality_approval.csv", record);
 
-        // Refresh TableView
         tableData.add(record);
 
         statusLabel.setText("Quality approval recorded successfully.");

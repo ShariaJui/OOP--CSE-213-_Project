@@ -94,8 +94,8 @@ public class ManagerBreakdownController {
     @FXML
     private void saveBreakdown(ActionEvent event) {
 
-        String machineId = machineIdField.getText().trim();
-        String description = descriptionArea.getText().trim();
+        String machineId = machineIdField.getText();
+        String description = descriptionArea.getText();
         String severity = severityComboBox.getValue();
         String repairStatus = repairStatusComboBox.getValue();
 
@@ -108,7 +108,6 @@ public class ManagerBreakdownController {
             return;
         }
 
-        // Keep the pipe character from breaking the CSV-style record format.
         description = description.replace("|", "/")
                 .replace("\n", " ");
 

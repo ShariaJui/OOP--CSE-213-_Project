@@ -72,9 +72,8 @@ public class QAPackagingIntegrityController {
                 FXCollections.observableArrayList(
                         "Plastic Bottle",
                         "Glass Bottle",
-                        "Carton",
-                        "Plastic Pouch",
-                        "Cup"
+                        "Carton"
+
                 )
         );
 
@@ -103,8 +102,8 @@ public class QAPackagingIntegrityController {
         resultComboBox.setItems(
                 FXCollections.observableArrayList(
                         "Passed",
-                        "Failed",
-                        "Needs Further Inspection"
+                        "Failed"
+
                 )
         );
 
@@ -139,7 +138,7 @@ public class QAPackagingIntegrityController {
     @FXML
     private void saveIntegrityTest(ActionEvent event) {
 
-        String batchId = batchIdField.getText().trim();
+        String batchId = batchIdField.getText();
         String packagingType = packagingTypeComboBox.getValue();
         String sealCondition = sealConditionComboBox.getValue();
         String leakage = leakageComboBox.getValue();

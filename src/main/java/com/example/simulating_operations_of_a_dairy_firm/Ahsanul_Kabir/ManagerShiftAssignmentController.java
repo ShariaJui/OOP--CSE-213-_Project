@@ -91,7 +91,7 @@ public class ManagerShiftAssignmentController {
     @FXML
     private void saveAssignment(ActionEvent event) {
 
-        String workerId = workerIdField.getText().trim();
+        String workerId = workerIdField.getText();
         String shift = shiftComboBox.getValue();
         String machineLine = machineLineComboBox.getValue();
 

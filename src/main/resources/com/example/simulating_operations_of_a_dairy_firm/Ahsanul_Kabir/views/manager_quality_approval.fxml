@@ -1,72 +1,48 @@
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?xml version="1.0" encoding="UTF-8"?>
 
-<AnchorPane prefHeight="750.0" prefWidth="1100.0"
-            style="-fx-background-color: #f0f7f4;"
-            xmlns="http://javafx.com/javafx/21"
-            xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.ManagerQualityApprovalController">
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
 
-    <VBox spacing="12"
-          AnchorPane.topAnchor="20"
-          AnchorPane.bottomAnchor="20"
-          AnchorPane.leftAnchor="30"
-          AnchorPane.rightAnchor="30">
+<AnchorPane prefHeight="750.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.ManagerQualityApprovalController">
 
-        <Button text="Back to Dashboard"
-                onAction="#backToDashboard"
-                prefWidth="170"
-                style="-fx-background-color: #596b63; -fx-text-fill: white;"/>
+    <VBox spacing="12" AnchorPane.bottomAnchor="20" AnchorPane.leftAnchor="30" AnchorPane.rightAnchor="30" AnchorPane.topAnchor="20">
 
-        <Label text="Record Quality Approval"
-               style="-fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: #185c40;"/>
+        <Button onAction="#backToDashboard" prefWidth="170" text="Back to Dashboard" />
 
-        <Label text="Batch ID"/>
-        <TextField fx:id="batchIdField"
-                   promptText="Enter batch ID"
-                   prefWidth="350"/>
+        <Label style="-fx-font-size: 25px;" text="Record Quality Approval" />
 
-        <Label text="Approval Status"/>
-        <ComboBox fx:id="approvalComboBox"
-                  promptText="Select approval status"
-                  prefWidth="350"/>
+        <Label text="Batch ID" />
+        <TextField fx:id="batchIdField" prefWidth="350" promptText="Enter batch ID" />
 
-        <Label text="Approval Note"/>
-        <TextArea fx:id="noteArea"
-                  promptText="Enter approval or rejection reason"
-                  prefWidth="450"
-                  prefHeight="90"/>
+        <Label text="Approval Status" />
+        <ComboBox fx:id="approvalComboBox" prefWidth="350" promptText="Select approval status" />
 
-        <Button text="Save Quality Approval"
-                onAction="#saveApproval"
-                prefWidth="220"
-                style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        <Label text="Approval Note" />
+        <TextArea fx:id="noteArea" prefHeight="90" prefWidth="450" promptText="Enter approval or rejection reason" />
 
-        <Label fx:id="statusLabel"
-               wrapText="true"
-               style="-fx-text-fill: #185c40; -fx-font-weight: bold;"/>
+        <Button onAction="#saveApproval" prefWidth="220" text="Save Quality Approval" />
 
-        <Label text="Quality Approval Records"
-               style="-fx-font-size: 19px; -fx-font-weight: bold; -fx-text-fill: #185c40;"/>
+        <Label fx:id="statusLabel" style="-fx-text-fill: #185c40; -fx-font-weight: bold;" wrapText="true" />
+
+        <Label style="-fx-font-size: 19px;" text="Quality Approval Records" />
 
         <TableView fx:id="approvalTable" VBox.vgrow="ALWAYS">
             <columns>
 
-                <TableColumn fx:id="batchIdColumn"
-                             text="Batch ID"
-                             prefWidth="190"/>
+                <TableColumn fx:id="batchIdColumn" prefWidth="190" text="Batch ID" />
 
-                <TableColumn fx:id="statusColumn"
-                             text="Approval Status"
-                             prefWidth="160"/>
+                <TableColumn fx:id="statusColumn" prefWidth="160" text="Approval Status" />
 
-                <TableColumn fx:id="noteColumn"
-                             text="Approval Note"
-                             prefWidth="350"/>
+                <TableColumn fx:id="noteColumn" prefWidth="350" text="Approval Note" />
 
-                <TableColumn fx:id="dateColumn"
-                             text="Date Recorded"
-                             prefWidth="200"/>
+                <TableColumn fx:id="dateColumn" prefWidth="200" text="Date Recorded" />
 
             </columns>
         </TableView>
