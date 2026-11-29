@@ -1,6 +1,8 @@
 package com.example.simulating_operations_of_a_dairy_firm;
 
-import com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.DataManager;
+import com.example.simulating_operations_of_a_dairy_firm.mst_sharia_khoda_jui_2312675.*;
+import com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.*;
+import com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah.*;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
