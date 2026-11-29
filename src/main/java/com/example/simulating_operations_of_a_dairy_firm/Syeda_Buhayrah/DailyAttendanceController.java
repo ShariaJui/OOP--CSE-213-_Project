@@ -83,7 +83,6 @@ public class DailyAttendanceController {
         messageLabel.setText("Select a date and load employees.");
     }
 
-    // Load Employees
     @FXML
     private void loadEmployeesOA(ActionEvent event) {
 

@@ -1,85 +1,40 @@
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?xml version="1.0" encoding="UTF-8"?>
 
-<AnchorPane prefHeight="750.0" prefWidth="1100.0"
-            style="-fx-background-color: #f0f7f4;"
-            xmlns="http://javafx.com/javafx/21"
-            xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.QAInspectorController">
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.TilePane?>
+<?import javafx.scene.layout.VBox?>
 
-    <VBox alignment="CENTER"
-          spacing="18"
-          AnchorPane.topAnchor="25"
-          AnchorPane.bottomAnchor="25"
-          AnchorPane.leftAnchor="40"
-          AnchorPane.rightAnchor="40">
+<AnchorPane prefHeight="750.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.QAInspectorController">
 
-        <Label text="QUALITY ASSURANCE INSPECTOR"
-               style="-fx-font-size: 27px; -fx-font-weight: bold; -fx-text-fill: #185c40;"/>
+    <VBox alignment="CENTER" spacing="18" AnchorPane.bottomAnchor="25" AnchorPane.leftAnchor="40" AnchorPane.rightAnchor="40" AnchorPane.topAnchor="25">
 
-        <Label text="Select a quality assurance operation"
-               style="-fx-font-size: 17px; -fx-text-fill: #263b35;"/>
+        <Label style="-fx-font-size: 25;" text="QUALITY ASSURANCE INSPECTOR" />
 
-        <TilePane alignment="CENTER"
-                  hgap="20"
-                  vgap="18"
-                  prefColumns="2">
+        <Label style="-fx-font-size: 17px;" text="Select a quality assurance operation" />
 
-            <Button text="Log Chemical Analysis"
-                    onAction="#openChemicalAnalysis"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+        <TilePane alignment="CENTER" hgap="20" prefColumns="2" vgap="18">
 
-            <Button text="Record Microbiological Test"
-                    onAction="#openMicrobiologyTest"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <Button onAction="#openChemicalAnalysis" prefHeight="65" prefWidth="300" text="Log Chemical Analysis" />
 
-            <Button text="Create Non-Conformance Report"
-                    onAction="#openNonConformance"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <Button onAction="#openMicrobiologyTest" prefHeight="65" prefWidth="300" text="Record Microbiological Test" />
 
-            <Button text="Packaging Integrity Test"
-                    onAction="#openPackagingIntegrity"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <Button onAction="#openNonConformance" prefHeight="65" prefWidth="300" text="Create Non-Conformance Report" />
 
-            <Button text="Issue Hygiene Compliance Ticket"
-                    onAction="#openHygieneTicket"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <Button onAction="#openPackagingIntegrity" prefHeight="65" prefWidth="300" text="Packaging Integrity Test" />
 
-            <Button text="Schedule Re-inspection"
-                    onAction="#openReinspection"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <Button onAction="#openHygieneTicket" prefHeight="65" prefWidth="300" text="Issue Hygiene Compliance Ticket" />
 
-            <Button text="View Rejected Batch Log"
-                    onAction="#openRejectedBatchLog"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <Button onAction="#openReinspection" prefHeight="65" prefWidth="300" text="Schedule Re-inspection" />
 
-            <Button text="Submit Weekly Quality Summary"
-                    onAction="#openWeeklySummary"
-                    prefWidth="300"
-                    prefHeight="65"
-                    style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <Button onAction="#openRejectedBatchLog" prefHeight="65" prefWidth="300" text="View Rejected Batch Log" />
+
+            <Button onAction="#openWeeklySummary" prefHeight="65" prefWidth="300" text="Submit Weekly Quality Summary" />
 
         </TilePane>
 
-        <Button text="Back to Role Selection"
-                onAction="#backToRoleSelection"
-                prefWidth="230"
-                prefHeight="40"
-                style="-fx-background-color: #596b63; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        <Button onAction="#backToRoleSelection" prefHeight="40" prefWidth="230" text="Back to Role Selection" />
 
     </VBox>
 

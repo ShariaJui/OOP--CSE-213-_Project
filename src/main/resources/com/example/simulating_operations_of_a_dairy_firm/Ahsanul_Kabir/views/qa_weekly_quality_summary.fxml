@@ -1,3 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
 <?import javafx.scene.control.Button?>
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.TableColumn?>
@@ -6,147 +8,61 @@
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.QAWeeklyQualitySummaryController"
-            prefWidth="1100.0"
-            prefHeight="750.0"
-            style="-fx-background-color: #f3f7f4;">
+<AnchorPane prefHeight="750.0" prefWidth="1100.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/26" fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.QAWeeklyQualitySummaryController">
 
-    <Label text="Weekly Quality Summary"
-           layoutX="35.0"
-           layoutY="15.0"
-           style="-fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: #24543b;"/>
+    <Label layoutX="35.0" layoutY="15.0" style="-fx-font-size: 25px;" text="Weekly Quality Summary" />
 
-    <Label text="Week / Period"
-           layoutX="40.0"
-           layoutY="65.0"/>
+    <Label layoutX="40.0" layoutY="65.0" text="Week / Period" />
 
-    <TextField fx:id="weekField"
-               promptText="Example: Week 1 - November 2026"
-               layoutX="220.0"
-               layoutY="60.0"
-               prefWidth="300.0"/>
+    <TextField fx:id="weekField" layoutX="220.0" layoutY="60.0" prefWidth="300.0" promptText="Example: Week 1 - November 2026" />
 
-    <Label text="Total Batches Inspected"
-           layoutX="40.0"
-           layoutY="110.0"/>
+    <Label layoutX="40.0" layoutY="110.0" text="Total Batches Inspected" />
 
-    <TextField fx:id="totalBatchesField"
-               promptText="Enter total"
-               layoutX="220.0"
-               layoutY="105.0"
-               prefWidth="180.0"/>
+    <TextField fx:id="totalBatchesField" layoutX="220.0" layoutY="105.0" prefWidth="180.0" promptText="Enter total" />
 
-    <Label text="Passed Batches"
-           layoutX="40.0"
-           layoutY="155.0"/>
+    <Label layoutX="40.0" layoutY="155.0" text="Passed Batches" />
 
-    <TextField fx:id="passedBatchesField"
-               promptText="Enter passed count"
-               layoutX="220.0"
-               layoutY="150.0"
-               prefWidth="180.0"/>
+    <TextField fx:id="passedBatchesField" layoutX="220.0" layoutY="150.0" prefWidth="180.0" promptText="Enter passed count" />
 
-    <Label text="Failed Batches"
-           layoutX="40.0"
-           layoutY="200.0"/>
+    <Label layoutX="40.0" layoutY="200.0" text="Failed Batches" />
 
-    <TextField fx:id="failedBatchesField"
-               promptText="Enter failed count"
-               layoutX="220.0"
-               layoutY="195.0"
-               prefWidth="180.0"/>
+    <TextField fx:id="failedBatchesField" layoutX="220.0" layoutY="195.0" prefWidth="180.0" promptText="Enter failed count" />
 
-    <Button text="Calculate Pass Rate"
-            onAction="#calculatePassRate"
-            layoutX="220.0"
-            layoutY="240.0"
-            prefWidth="180.0"
-            style="-fx-background-color: #3976a5; -fx-text-fill: white; -fx-font-weight: bold;"/>
+    <Button layoutX="220.0" layoutY="240.0" onAction="#calculatePassRate" prefWidth="180.0" text="Calculate Pass Rate" />
 
-    <Label text="Pass Rate:"
-           layoutX="430.0"
-           layoutY="247.0"
-           style="-fx-font-weight: bold;"/>
+    <Label layoutX="430.0" layoutY="247.0" style="-fx-font-weight: bold;" text="Pass Rate:" />
 
-    <Label fx:id="passRateLabel"
-           text="Not calculated"
-           layoutX="510.0"
-           layoutY="247.0"
-           style="-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #24543b;"/>
+    <Label fx:id="passRateLabel" layoutX="510.0" layoutY="247.0" text="Not calculated" />
 
-    <Label text="Remarks"
-           layoutX="40.0"
-           layoutY="290.0"/>
+    <Label layoutX="40.0" layoutY="290.0" text="Remarks" />
 
-    <TextArea fx:id="remarksArea"
-              promptText="Enter weekly quality observations"
-              layoutX="220.0"
-              layoutY="285.0"
-              prefWidth="350.0"
-              prefHeight="65.0"
-              wrapText="true"/>
+    <TextArea fx:id="remarksArea" layoutX="220.0" layoutY="285.0" prefHeight="65.0" prefWidth="350.0" promptText="Enter weekly quality observations" wrapText="true" />
 
-    <Button text="Save Weekly Summary"
-            onAction="#saveWeeklySummary"
-            layoutX="220.0"
-            layoutY="365.0"
-            prefWidth="190.0"
-            style="-fx-background-color: #2e7d50; -fx-text-fill: white; -fx-font-weight: bold;"/>
+    <Button layoutX="220.0" layoutY="365.0" onAction="#saveWeeklySummary" prefWidth="190.0" text="Save Weekly Summary" />
 
-    <Label fx:id="statusLabel"
-           layoutX="430.0"
-           layoutY="373.0"
-           prefWidth="550.0"
-           style="-fx-text-fill: #24543b;"/>
+    <Label fx:id="statusLabel" layoutX="430.0" layoutY="373.0" prefWidth="550.0" style="-fx-text-fill: #24543b;" />
 
-    <Label text="Weekly Quality Summary History"
-           layoutX="40.0"
-           layoutY="415.0"
-           style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+    <Label layoutX="40.0" layoutY="415.0" style="-fx-font-size: 18px;" text="Weekly Quality Summary History" />
 
-    <TableView fx:id="summaryTable"
-               layoutX="40.0"
-               layoutY="450.0"
-               prefWidth="1020.0"
-               prefHeight="195.0">
+    <TableView fx:id="summaryTable" layoutX="40.0" layoutY="450.0" prefHeight="195.0" prefWidth="1020.0">
 
         <columns>
-            <TableColumn fx:id="weekColumn"
-                         text="Week"
-                         prefWidth="150.0"/>
+            <TableColumn fx:id="weekColumn" prefWidth="150.0" text="Week" />
 
-            <TableColumn fx:id="totalColumn"
-                         text="Total"
-                         prefWidth="90.0"/>
+            <TableColumn fx:id="totalColumn" prefWidth="90.0" text="Total" />
 
-            <TableColumn fx:id="passedColumn"
-                         text="Passed"
-                         prefWidth="90.0"/>
+            <TableColumn fx:id="passedColumn" prefWidth="90.0" text="Passed" />
 
-            <TableColumn fx:id="failedColumn"
-                         text="Failed"
-                         prefWidth="90.0"/>
+            <TableColumn fx:id="failedColumn" prefWidth="90.0" text="Failed" />
 
-            <TableColumn fx:id="passRateColumn"
-                         text="Pass Rate"
-                         prefWidth="110.0"/>
+            <TableColumn fx:id="passRateColumn" prefWidth="110.0" text="Pass Rate" />
 
-            <TableColumn fx:id="remarksColumn"
-                         text="Remarks"
-                         prefWidth="250.0"/>
+            <TableColumn fx:id="remarksColumn" prefWidth="250.0" text="Remarks" />
 
-            <TableColumn fx:id="dateColumn"
-                         text="Report Date"
-                         prefWidth="230.0"/>
+            <TableColumn fx:id="dateColumn" prefWidth="230.0" text="Report Date" />
         </columns>
     </TableView>
 
-    <Button text="Back to QA Dashboard"
-            onAction="#backToDashboard"
-            layoutX="40.0"
-            layoutY="680.0"
-            prefWidth="190.0"
-            style="-fx-background-color: #455a64; -fx-text-fill: white;"/>
+    <Button layoutX="40.0" layoutY="680.0" onAction="#backToDashboard" prefWidth="190.0" text="Back to QA Dashboard" />
 
 </AnchorPane>

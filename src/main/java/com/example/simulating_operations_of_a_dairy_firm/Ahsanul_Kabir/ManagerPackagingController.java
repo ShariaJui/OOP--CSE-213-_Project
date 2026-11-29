@@ -82,9 +82,9 @@ public class ManagerPackagingController {
     @FXML
     private void savePackaging(ActionEvent event) {
 
-        String batchId = batchIdField.getText().trim();
+        String batchId = batchIdField.getText();
         String packagingType = packagingTypeComboBox.getValue();
-        String packageCountText = packageCountField.getText().trim();
+        String packageCountText = packageCountField.getText();
 
         if (batchId.isEmpty()
                 || packagingType == null

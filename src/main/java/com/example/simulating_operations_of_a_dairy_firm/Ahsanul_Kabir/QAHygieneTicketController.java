@@ -67,8 +67,7 @@ public class QAHygieneTicketController {
                 FXCollections.observableArrayList(
                         "Low",
                         "Medium",
-                        "High",
-                        "Critical"
+                        "High"
                 )
         );
 
@@ -76,7 +75,6 @@ public class QAHygieneTicketController {
                 FXCollections.observableArrayList(
                         "Open",
                         "In Progress",
-                        "Resolved",
                         "Closed"
                 )
         );
@@ -109,9 +107,9 @@ public class QAHygieneTicketController {
     @FXML
     private void saveHygieneTicket(ActionEvent event) {
 
-        String area = areaField.getText().trim();
-        String issue = issueDescriptionArea.getText().trim();
-        String employeeId = employeeIdField.getText().trim();
+        String area = areaField.getText();
+        String issue = issueDescriptionArea.getText();
+        String employeeId = employeeIdField.getText();
         String priority = priorityComboBox.getValue();
         String status = statusComboBox.getValue();
 

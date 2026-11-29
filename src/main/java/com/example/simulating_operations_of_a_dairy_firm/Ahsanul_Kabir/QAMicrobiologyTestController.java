@@ -59,9 +59,6 @@ public class QAMicrobiologyTestController {
         microorganismComboBox.setItems(
                 FXCollections.observableArrayList(
                         "Total Plate Count",
-                        "Coliform",
-                        "E. coli",
-                        "Salmonella",
                         "Yeast and Mold"
                 )
         );
@@ -69,8 +66,7 @@ public class QAMicrobiologyTestController {
         resultComboBox.setItems(
                 FXCollections.observableArrayList(
                         "Passed",
-                        "Failed",
-                        "Needs Further Testing"
+                        "Failed"
                 )
         );
 
@@ -99,9 +95,9 @@ public class QAMicrobiologyTestController {
     @FXML
     private void saveMicrobiologyTest(ActionEvent event) {
 
-        String batchId = batchIdField.getText().trim();
+        String batchId = batchIdField.getText();
         String microorganism = microorganismComboBox.getValue();
-        String colonyCountText = colonyCountField.getText().trim();
+        String colonyCountText = colonyCountField.getText();
         String result = resultComboBox.getValue();
 
         if (batchId.isEmpty()

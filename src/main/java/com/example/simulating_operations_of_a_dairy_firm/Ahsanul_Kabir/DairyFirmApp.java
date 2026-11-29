@@ -11,10 +11,8 @@ public class DairyFirmApp extends Application {
     @Override
     public void start(Stage stage) throws Exception {
 
-        // Load all previously saved records
         DataManager.loadAllData();
 
-        // Open the role selection screen
         FXMLLoader loader = new FXMLLoader(
                 getClass().getResource("views/role-selection.fxml")
         );

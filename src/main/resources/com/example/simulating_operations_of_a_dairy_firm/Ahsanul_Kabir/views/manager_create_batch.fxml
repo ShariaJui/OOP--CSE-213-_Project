@@ -1,74 +1,48 @@
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?xml version="1.0" encoding="UTF-8"?>
 
-<AnchorPane prefHeight="750.0" prefWidth="1100.0"
-            style="-fx-background-color: #f0f7f4;"
-            xmlns="http://javafx.com/javafx/21"
-            xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.ManagerCreateBatchController">
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
 
-    <VBox spacing="12"
-          AnchorPane.topAnchor="20"
-          AnchorPane.bottomAnchor="20"
-          AnchorPane.leftAnchor="30"
-          AnchorPane.rightAnchor="30">
+<AnchorPane prefHeight="750.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.Ahsanul_Kabir.ManagerCreateBatchController">
 
-        <Button text="Back to Dashboard"
-                onAction="#backToDashboard"
-                prefWidth="170"
-                style="-fx-background-color: #596b63; -fx-text-fill: white;"/>
+    <VBox spacing="12" AnchorPane.bottomAnchor="20" AnchorPane.leftAnchor="30" AnchorPane.rightAnchor="30" AnchorPane.topAnchor="20">
 
-        <Label text="Create Processing Batch"
-               style="-fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: #185c40;"/>
+        <Button onAction="#backToDashboard" prefWidth="170" text="Back to Dashboard" />
 
-        <Label text="Select Raw Milk Tank"/>
-        <ComboBox fx:id="tankComboBox"
-                  promptText="Select tank"
-                  prefWidth="350"/>
+        <Label style="-fx-font-size: 25px;" text="Create Processing Batch" />
 
-        <Label text="Select Product Type"/>
-        <ComboBox fx:id="productComboBox"
-                  promptText="Select dairy product"
-                  prefWidth="350"/>
+        <Label text="Select Raw Milk Tank" />
+        <ComboBox fx:id="tankComboBox" prefWidth="350" promptText="Select tank" />
 
-        <Label text="Quantity (litres or kg)"/>
-        <TextField fx:id="quantityField"
-                   promptText="Enter quantity"
-                   prefWidth="350"/>
+        <Label text="Select Product Type" />
+        <ComboBox fx:id="productComboBox" prefWidth="350" promptText="Select dairy product" />
 
-        <Button text="Create Batch"
-                onAction="#saveBatch"
-                prefWidth="180"
-                style="-fx-background-color: #237a57; -fx-text-fill: white; -fx-font-weight: bold;"/>
+        <Label text="Quantity (litres or kg)" />
+        <TextField fx:id="quantityField" prefWidth="350" promptText="Enter quantity" />
 
-        <Label fx:id="statusLabel"
-               wrapText="true"
-               style="-fx-text-fill: #185c40; -fx-font-weight: bold;"/>
+        <Button onAction="#saveBatch" prefWidth="180" text="Create Batch" />
 
-        <Label text="Saved Processing Batches"
-               style="-fx-font-size: 19px; -fx-font-weight: bold; -fx-text-fill: #185c40;"/>
+        <Label fx:id="statusLabel" style="-fx-text-fill: #185c40; -fx-font-weight: bold;" wrapText="true" />
+
+        <Label style="-fx-font-size: 19px;" text="Saved Processing Batches" />
 
         <TableView fx:id="batchTable" VBox.vgrow="ALWAYS">
             <columns>
-                <TableColumn fx:id="batchIdColumn"
-                             text="Batch ID"
-                             prefWidth="200"/>
+                <TableColumn fx:id="batchIdColumn" prefWidth="200" text="Batch ID" />
 
-                <TableColumn fx:id="tankColumn"
-                             text="Raw Milk Tank"
-                             prefWidth="150"/>
+                <TableColumn fx:id="tankColumn" prefWidth="150" text="Raw Milk Tank" />
 
-                <TableColumn fx:id="productColumn"
-                             text="Product"
-                             prefWidth="150"/>
+                <TableColumn fx:id="productColumn" prefWidth="150" text="Product" />
 
-                <TableColumn fx:id="quantityColumn"
-                             text="Quantity"
-                             prefWidth="120"/>
+                <TableColumn fx:id="quantityColumn" prefWidth="120" text="Quantity" />
 
-                <TableColumn fx:id="dateColumn"
-                             text="Created Date"
-                             prefWidth="200"/>
+                <TableColumn fx:id="dateColumn" prefWidth="200" text="Created Date" />
             </columns>
         </TableView>
 
