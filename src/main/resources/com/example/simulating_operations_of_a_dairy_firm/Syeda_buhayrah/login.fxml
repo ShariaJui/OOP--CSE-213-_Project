@@ -6,7 +6,7 @@
 <?import javafx.scene.text.Text?>
 
 
-<AnchorPane prefHeight="513.0" prefWidth="778.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.loginController">
+<AnchorPane prefHeight="513.0" prefWidth="778.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah.loginController">
    <children>
       <TextField fx:id="userNameTF" layoutX="283.0" layoutY="142.0" promptText="Name" />
       <Text layoutX="214.0" layoutY="159.0" strokeType="OUTSIDE" strokeWidth="0.0" text="UserName" />

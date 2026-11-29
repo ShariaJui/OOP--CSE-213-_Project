@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah.ProcessEmployeePayrollController"
+            prefHeight="700.0" prefWidth="950.0">
+
+    <children>
+
+        <!-- Title -->
+        <Label text="Process Employee Payroll"
+               layoutX="320.0" layoutY="25.0"
+               style="-fx-font-size: 23px; -fx-font-weight: bold;"/>
+
+        <!-- Payroll Month -->
+        <Label text="Payroll Month (YYYY-MM):"
+               layoutX="50.0" layoutY="95.0"/>
+
+        <TextField fx:id="monthField"
+                   layoutX="230.0" layoutY="90.0"
+                   prefWidth="180.0"
+                   promptText="Example: 2026-11"/>
+
+        <!-- Employee Search -->
+        <Label text="Employee ID:"
+               layoutX="470.0" layoutY="95.0"/>
+
+        <TextField fx:id="employeeIdField"
+                   layoutX="580.0" layoutY="90.0"
+                   prefWidth="170.0"
+                   promptText="Enter Employee ID"/>
+
+        <!-- Load Payroll -->
+        <Button text="Load Payroll"
+                layoutX="770.0" layoutY="90.0"
+                prefWidth="120.0"
+                onAction="#loadPayrollPR"/>
+
+        <Separator layoutX="40.0" layoutY="145.0"
+                   prefWidth="870.0"/>
+
+        <!-- Payroll Table -->
+        <Label text="Monthly Payroll Records"
+               layoutX="50.0" layoutY="170.0"
+               style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+        <TableView fx:id="payrollTable"
+                   layoutX="40.0" layoutY="205.0"
+                   prefWidth="870.0"
+                   prefHeight="240.0">
+
+            <columns>
+
+                <TableColumn fx:id="salaryIdColumn"
+                             text="Salary ID"
+                             prefWidth="75.0"/>
+
+                <TableColumn fx:id="employeeIdColumn"
+                             text="Employee ID"
+                             prefWidth="95.0"/>
+
+                <TableColumn fx:id="employeeNameColumn"
+                             text="Employee Name"
+                             prefWidth="135.0"/>
+
+                <TableColumn fx:id="baseSalaryColumn"
+                             text="Base Salary"
+                             prefWidth="105.0"/>
+
+                <TableColumn fx:id="overtimeColumn"
+                             text="Overtime"
+                             prefWidth="95.0"/>
+
+                <TableColumn fx:id="deductionColumn"
+                             text="Deduction"
+                             prefWidth="95.0"/>
+
+                <TableColumn fx:id="netSalaryColumn"
+                             text="Net Salary"
+                             prefWidth="105.0"/>
+
+                <TableColumn fx:id="statusColumn"
+                             text="Status"
+                             prefWidth="100.0"/>
+
+            </columns>
+
+        </TableView>
+
+        <Separator layoutX="40.0" layoutY="465.0"
+                   prefWidth="870.0"/>
+
+        <!-- Selected Payroll Details -->
+        <Label text="Payroll Details"
+               layoutX="50.0" layoutY="485.0"
+               style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+        <Label text="Employee Name:"
+               layoutX="60.0" layoutY="535.0"/>
+
+        <TextField fx:id="selectedNameField"
+                   layoutX="200.0" layoutY="530.0"
+                   prefWidth="220.0"
+                   editable="false"/>
+
+        <Label text="Base Salary:"
+               layoutX="480.0" layoutY="535.0"/>
+
+        <TextField fx:id="selectedBaseSalaryField"
+                   layoutX="610.0" layoutY="530.0"
+                   prefWidth="220.0"
+                   editable="false"/>
+
+        <Label text="Overtime Payment:"
+               layoutX="60.0" layoutY="580.0"/>
+
+        <TextField fx:id="selectedOvertimeField"
+                   layoutX="200.0" layoutY="575.0"
+                   prefWidth="220.0"
+                   editable="false"/>
+
+        <Label text="Deduction:"
+               layoutX="480.0" layoutY="580.0"/>
+
+        <TextField fx:id="selectedDeductionField"
+                   layoutX="610.0" layoutY="575.0"
+                   prefWidth="220.0"
+                   editable="false"/>
+
+        <Label text="Final Net Salary:"
+               layoutX="60.0" layoutY="625.0"/>
+
+        <TextField fx:id="selectedNetSalaryField"
+                   layoutX="200.0" layoutY="620.0"
+                   prefWidth="220.0"
+                   editable="false"/>
+
+        <!-- Approve Button -->
+        <Button text="Approve Payroll"
+                layoutX="480.0" layoutY="620.0"
+                prefWidth="140.0"
+                onAction="#approvePayrollPR"/>
+
+        <!-- Reject Button -->
+        <Button text="Reject Payroll"
+                layoutX="640.0" layoutY="620.0"
+                prefWidth="130.0"
+                onAction="#rejectPayrollPR"/>
+
+        <!-- Clear Button -->
+        <Button text="Clear"
+                layoutX="790.0" layoutY="620.0"
+                prefWidth="100.0"
+                onAction="#clearFieldsPR"/>
+
+        <!-- Message -->
+        <Label fx:id="messageLabel"
+               layoutX="50.0" layoutY="670.0"
+               prefWidth="850.0"
+               wrapText="true"/>
+
+    </children>
+
+</AnchorPane>

@@ -1,9 +1,8 @@
-package com.example.simulating_operations_of_a_dairy_firm;
+package com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah;
 
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.CheckBoxTableCell;
-import javafx.scene.text.Text;
 import javafx.beans.property.*;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;

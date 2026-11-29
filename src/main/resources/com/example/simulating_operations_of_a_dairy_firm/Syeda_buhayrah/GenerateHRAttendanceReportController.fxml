@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah.GenerateHRAttendanceReportController"
+            prefHeight="700.0" prefWidth="950.0">
+
+    <children>
+
+        <!-- Title -->
+
+        <Label text="Generate HR &amp; Attendance Report"
+               layoutX="270.0" layoutY="25.0"
+               style="-fx-font-size: 23px; -fx-font-weight: bold;"/>
+
+        <!-- Report Type -->
+
+        <Label text="Report Type:"
+               layoutX="60.0" layoutY="95.0"/>
+
+        <ComboBox fx:id="reportTypeComboBox"
+                  layoutX="200.0" layoutY="90.0"
+                  prefWidth="250.0"
+                  promptText="Select Report Type"/>
+
+        <!-- Department -->
+
+        <Label text="Department:"
+               layoutX="500.0" layoutY="95.0"/>
+
+        <ComboBox fx:id="departmentComboBox"
+                  layoutX="620.0" layoutY="90.0"
+                  prefWidth="250.0"
+                  promptText="Select Department"/>
+
+        <!-- Start Date -->
+
+        <Label text="Start Date:"
+               layoutX="60.0" layoutY="155.0"/>
+
+        <DatePicker fx:id="startDatePicker"
+                    layoutX="200.0" layoutY="150.0"
+                    prefWidth="250.0"
+                    promptText="Select Start Date"/>
+
+        <!-- End Date -->
+
+        <Label text="End Date:"
+               layoutX="500.0" layoutY="155.0"/>
+
+        <DatePicker fx:id="endDatePicker"
+                    layoutX="620.0" layoutY="150.0"
+                    prefWidth="250.0"
+                    promptText="Select End Date"/>
+
+        <!-- Generate Button -->
+
+        <Button text="Generate Report"
+                layoutX="250.0" layoutY="210.0"
+                prefWidth="160.0"
+                onAction="#generateReportHR"/>
+
+        <!-- Export Button -->
+
+        <Button text="Export Report"
+                layoutX="450.0" layoutY="210.0"
+                prefWidth="160.0"
+                onAction="#exportReportHR"/>
+
+        <!-- Separator -->
+
+        <Separator layoutX="50.0" layoutY="265.0"
+                   prefWidth="850.0"/>
+
+        <!-- Report Table -->
+
+        <Label text="Generated Report"
+               layoutX="60.0" layoutY="290.0"
+               style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+        <TableView fx:id="reportTable"
+                   layoutX="40.0" layoutY="325.0"
+                   prefWidth="870.0"
+                   prefHeight="290.0">
+
+            <columns>
+
+                <TableColumn fx:id="employeeIdColumn"
+                             text="Employee ID"
+                             prefWidth="100.0"/>
+
+                <TableColumn fx:id="employeeNameColumn"
+                             text="Employee Name"
+                             prefWidth="145.0"/>
+
+                <TableColumn fx:id="departmentColumn"
+                             text="Department"
+                             prefWidth="120.0"/>
+
+                <TableColumn fx:id="presentDaysColumn"
+                             text="Present Days"
+                             prefWidth="100.0"/>
+
+                <TableColumn fx:id="absentDaysColumn"
+                             text="Absent Days"
+                             prefWidth="100.0"/>
+
+                <TableColumn fx:id="baseSalaryColumn"
+                             text="Base Salary"
+                             prefWidth="100.0"/>
+
+                <TableColumn fx:id="overtimePaymentColumn"
+                             text="Overtime"
+                             prefWidth="100.0"/>
+
+                <TableColumn fx:id="netSalaryColumn"
+                             text="Net Salary"
+                             prefWidth="100.0"/>
+
+            </columns>
+
+        </TableView>
+
+        <!-- Clear Button -->
+
+        <Button text="Clear"
+                layoutX="400.0" layoutY="635.0"
+                prefWidth="120.0"
+                onAction="#clearFieldsHR"/>
+
+        <!-- Message -->
+
+        <Label fx:id="messageLabel"
+               layoutX="50.0" layoutY="675.0"
+               prefWidth="850.0"
+               wrapText="true"/>
+
+    </children>
+
+</AnchorPane>

@@ -1,137 +1,134 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-
 <?import java.lang.*?>
 <?import java.util.*?>
 <?import javafx.scene.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
-<?import javafx.scene.text.*?>
 
 <AnchorPane xmlns="http://javafx.com/javafx"
             xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.simulating_operations_of_a_dairy_firm.SubmitMonthlySalaryController"
-            prefHeight="650.0" prefWidth="850.0">
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah.SubmitMonthlySalaryController"
+            prefHeight="700.0" prefWidth="750.0">
 
     <children>
 
-        <!-- Title -->
-        <Text layoutX="260.0" layoutY="45.0"
-              text="Submit Monthly Salary Record"
-              style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+        <Label text="Submit Monthly Salary Record"
+               layoutX="190.0" layoutY="30.0"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
 
         <!-- Employee ID -->
-        <Text layoutX="90.0" layoutY="105.0"
-              text="Employee ID"/>
 
-        <TextField fx:id="employeeIdField"
-                   layoutX="230.0" layoutY="85.0"
-                   prefWidth="220.0"
-                   promptText="Enter Employee ID"/>
+        <Label text="Employee ID:"
+               layoutX="60.0" layoutY="100.0"/>
 
-        <!-- Employee Name -->
-        <Text layoutX="90.0" layoutY="155.0"
-              text="Employee Name"/>
+        <ComboBox fx:id="employeeIdComboBox"
+                  layoutX="250.0" layoutY="95.0"
+                  prefWidth="300.0"
+                  promptText="Select Employee ID"/>
+
+        <Button text="Load Employee"
+                layoutX="250.0" layoutY="135.0"
+                prefWidth="130.0"
+                onAction="#loadEmployeeSM"/>
+
+        <Separator layoutX="60.0" layoutY="190.0"
+                   prefWidth="630.0"/>
+
+        <!-- Employee Information -->
+
+        <Label text="Employee Name:"
+               layoutX="60.0" layoutY="225.0"/>
 
         <TextField fx:id="employeeNameField"
-                   layoutX="230.0" layoutY="135.0"
-                   prefWidth="220.0"
-                   promptText="Enter Employee Name"/>
+                   layoutX="250.0" layoutY="220.0"
+                   prefWidth="300.0"
+                   editable="false"/>
 
-        <!-- Salary Month -->
-        <Text layoutX="90.0" layoutY="205.0"
-              text="Salary Month"/>
+        <Label text="Department:"
+               layoutX="60.0" layoutY="275.0"/>
 
-        <DatePicker fx:id="salaryMonthPicker"
-                    layoutX="230.0" layoutY="185.0"
-                    prefWidth="220.0"
-                    promptText="Select Month"/>
+        <TextField fx:id="departmentField"
+                   layoutX="250.0" layoutY="270.0"
+                   prefWidth="300.0"
+                   editable="false"/>
 
-        <!-- Base Salary -->
-        <Text layoutX="90.0" layoutY="255.0"
-              text="Base Salary"/>
+        <!-- Salary Information -->
+
+        <Label text="Base Salary (BDT):"
+               layoutX="60.0" layoutY="325.0"/>
 
         <TextField fx:id="baseSalaryField"
-                   layoutX="230.0" layoutY="235.0"
-                   prefWidth="220.0"
+                   layoutX="250.0" layoutY="320.0"
+                   prefWidth="300.0"
                    promptText="Enter Base Salary"/>
 
-        <!-- Overtime Hours -->
-        <Text layoutX="90.0" layoutY="305.0"
-              text="Overtime Hours"/>
+        <Label text="Overtime Hours:"
+               layoutX="60.0" layoutY="375.0"/>
 
         <TextField fx:id="overtimeHoursField"
-                   layoutX="230.0" layoutY="285.0"
-                   prefWidth="220.0"
+                   layoutX="250.0" layoutY="370.0"
+                   prefWidth="300.0"
                    promptText="Enter Overtime Hours"/>
 
-        <!-- Overtime Rate -->
-        <Text layoutX="90.0" layoutY="355.0"
-              text="Overtime Rate / Hour"/>
+        <Label text="Overtime Rate (BDT):"
+               layoutX="60.0" layoutY="425.0"/>
 
         <TextField fx:id="overtimeRateField"
-                   layoutX="230.0" layoutY="335.0"
-                   prefWidth="220.0"
-                   promptText="Enter Hourly Rate"/>
+                   layoutX="250.0" layoutY="420.0"
+                   prefWidth="300.0"
+                   promptText="Enter Rate Per Hour"/>
 
-        <!-- Deductions -->
-        <Text layoutX="90.0" layoutY="405.0"
-              text="Deductions"/>
+        <Label text="Deductions (BDT):"
+               layoutX="60.0" layoutY="475.0"/>
 
-        <TextField fx:id="deductionsField"
-                   layoutX="230.0" layoutY="385.0"
-                   prefWidth="220.0"
-                   promptText="Enter Deductions"/>
+        <TextField fx:id="deductionField"
+                   layoutX="250.0" layoutY="470.0"
+                   prefWidth="300.0"
+                   promptText="Enter Total Deductions"/>
 
-        <!-- Calculate Button -->
-        <Button layoutX="230.0" layoutY="435.0"
-                text="Calculate Salary"
-                onAction="#calculateSalaryOA"
-                prefWidth="220.0"
-                prefHeight="35.0"/>
+        <Button text="Calculate Salary"
+                layoutX="250.0" layoutY="520.0"
+                prefWidth="150.0"
+                onAction="#calculateSalarySM"/>
 
-        <!-- Gross Salary -->
-        <Text layoutX="520.0" layoutY="105.0"
-              text="Gross Salary"
-              style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+        <!-- Salary Result -->
 
-        <Text fx:id="grossSalaryLabel"
-              layoutX="520.0" layoutY="140.0"
-              text="0.00"
-              style="-fx-font-size: 18px;"/>
+        <Label text="Total Monthly Salary (BDT):"
+               layoutX="60.0" layoutY="575.0"/>
 
-        <!-- Net Salary -->
-        <Text layoutX="520.0" layoutY="205.0"
-              text="Net Salary"
-              style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+        <TextField fx:id="totalSalaryField"
+                   layoutX="250.0" layoutY="570.0"
+                   prefWidth="300.0"
+                   editable="false"/>
 
-        <Text fx:id="netSalaryLabel"
-              layoutX="520.0" layoutY="240.0"
-              text="0.00"
-              style="-fx-font-size: 18px;"/>
+        <Label text="Approval Status:"
+               layoutX="60.0" layoutY="625.0"/>
 
-        <!-- Approval Status -->
-        <Text layoutX="520.0" layoutY="305.0"
-              text="Approval Status"
-              style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+        <ComboBox fx:id="approvalStatusComboBox"
+                  layoutX="250.0" layoutY="620.0"
+                  prefWidth="300.0"
+                  promptText="Approval Status"
+                  editable="false"/>
 
-        <Text fx:id="approvalStatusLabel"
-              layoutX="520.0" layoutY="340.0"
-              text="Pending Finance Approval"
-              style="-fx-font-size: 14px;"/>
+        <!-- Buttons -->
 
-        <!-- Submit Button -->
-        <Button layoutX="230.0" layoutY="495.0"
-                text="Submit Salary Record"
-                onAction="#submitSalaryOA"
-                prefWidth="220.0"
-                prefHeight="40.0"/>
+        <Button text="Submit Salary"
+                layoutX="100.0" layoutY="665.0"
+                prefWidth="150.0"
+                onAction="#submitSalarySM"/>
+
+        <Button text="Clear"
+                layoutX="300.0" layoutY="665.0"
+                prefWidth="100.0"
+                onAction="#clearFieldsSM"/>
 
         <!-- Message -->
-        <Text fx:id="messageLabel"
-              layoutX="150.0" layoutY="575.0"
-              text=""
-              style="-fx-font-size: 14px;"/>
+
+        <Label fx:id="messageLabel"
+               layoutX="60.0" layoutY="695.0"
+               prefWidth="630.0"
+               wrapText="true"/>
 
     </children>
 

@@ -9,7 +9,7 @@
 
 <AnchorPane xmlns="http://javafx.com/javafx"
             xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.simulating_operations_of_a_dairy_firm.ViewEmployeeDirectoryController"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah.ViewEmployeeDirectoryController"
             prefHeight="550.0" prefWidth="700.0">
 
     <children>

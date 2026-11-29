@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.simulating_operations_of_a_dairy_firm.Syeda_Buhayrah.ViewDailyCashFlowController"
+            prefHeight="620.0" prefWidth="700.0">
+
+    <children>
+
+        <Label text="View Daily Cash Flow"
+               layoutX="225.0" layoutY="25.0"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <Label text="Select Date:"
+               layoutX="50.0" layoutY="85.0"/>
+
+        <DatePicker fx:id="cashFlowDatePicker"
+                    layoutX="140.0" layoutY="80.0"
+                    prefWidth="180.0"
+                    promptText="Select Date"/>
+
+        <Label text="Category:"
+               layoutX="340.0" layoutY="85.0"/>
+
+        <ComboBox fx:id="categoryComboBox"
+                  layoutX="410.0" layoutY="80.0"
+                  prefWidth="150.0"
+                  promptText="Select Category"/>
+
+        <Button text="View Cash Flow"
+                layoutX="570.0" layoutY="80.0"
+                prefWidth="105.0"
+                onAction="#viewCashFlowOA"/>
+
+        <Separator layoutX="50.0" layoutY="125.0"
+                   prefWidth="625.0"/>
+
+        <Label text="Opening Balance (BDT):"
+               layoutX="50.0" layoutY="145.0"/>
+
+        <TextField fx:id="openingBalanceField"
+                   layoutX="220.0" layoutY="140.0"
+                   prefWidth="145.0"
+                   editable="false"/>
+
+        <Label text="Total Cash Income (BDT):"
+               layoutX="385.0" layoutY="145.0"/>
+
+        <TextField fx:id="totalIncomeField"
+                   layoutX="545.0" layoutY="140.0"
+                   prefWidth="130.0"
+                   editable="false"/>
+
+        <Label text="Total Cash Expense (BDT):"
+               layoutX="50.0" layoutY="185.0"/>
+
+        <TextField fx:id="totalExpenseField"
+                   layoutX="220.0" layoutY="180.0"
+                   prefWidth="145.0"
+                   editable="false"/>
+
+        <Label text="Available Balance (BDT):"
+               layoutX="385.0" layoutY="185.0"
+               style="-fx-font-weight: bold;"/>
+
+        <TextField fx:id="availableBalanceField"
+                   layoutX="545.0" layoutY="180.0"
+                   prefWidth="130.0"
+                   editable="false"
+                   style="-fx-font-weight: bold;"/>
+
+        <Separator layoutX="50.0" layoutY="225.0"
+                   prefWidth="625.0"/>
+
+        <TableView fx:id="cashFlowTableView"
+                   layoutX="50.0" layoutY="245.0"
+                   prefHeight="265.0" prefWidth="625.0">
+            <columns>
+                <TableColumn fx:id="transactionIdColumn" prefWidth="85.0" text="Txn ID"/>
+                <TableColumn fx:id="categoryColumn" prefWidth="145.0" text="Category"/>
+                <TableColumn fx:id="descriptionColumn" prefWidth="215.0" text="Description"/>
+                <TableColumn fx:id="typeColumn" prefWidth="80.0" text="Type"/>
+                <TableColumn fx:id="amountColumn" prefWidth="100.0" text="Amount (BDT)"/>
+            </columns>
+        </TableView>
+
+        <Button text="Clear"
+                layoutX="575.0" layoutY="530.0"
+                prefWidth="100.0"
+                onAction="#clearFieldsOA"/>
+
+        <Label fx:id="messageLabel"
+               layoutX="50.0" layoutY="535.0"
+               prefWidth="510.0"
+               wrapText="true"/>
+
+    </children>
+</AnchorPane>
